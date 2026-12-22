@@ -30,8 +30,8 @@ I build microservices in **Go** and **Laravel** at **HamrahGold**. Previously, I
 
 ## Engineering guides
 
-- **[Database engineering](https://github.com/ardavanshamroshan/database-engineering-fundumentals)** · What happens if a transfer stops after the debit?
-- **[System design](https://ardavanshamroshan.github.io/system-design/)** · What changes when every service talks to every other service?
+- **[Database engineering](https://github.com/ardavanshamroshan/database-engineering-fundumentals)** · What happens if a transfer stops after the debit? [Try four database exercises](https://ardavanshamroshan.github.io/database-engineering-fundumentals/fundamentals/).
+- **[System design](https://ardavanshamroshan.github.io/system-design/)** · Why can a reminder arrive twice? [Run nine recovery tests](https://ardavanshamroshan.github.io/system-design/labs/notification) · [فارسی](https://ardavanshamroshan.github.io/system-design/fa/labs/notification).
 - **[AI skills handbook](https://ardavanshamroshan.github.io/ai-skills/)** · Coding workflows in English and [فارسی](https://github.com/ardavanshamroshan/ai-skills/blob/main/docs/fa/index.md).
 
 <details>
