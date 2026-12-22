@@ -1,6 +1,6 @@
 <a href="https://ardavanshamroshan.ir/"><img src=".github/profile/portfolio.svg" alt="Portfolio" width="101" height="28" align="middle"></a> <a href="https://www.linkedin.com/in/ardavanshamroshan/"><img src=".github/profile/linkedin.svg" alt="LinkedIn" width="101" height="28" align="middle"></a> <a href="mailto:ardavanshamroshan@yahoo.com"><img src=".github/profile/email.svg" alt="Email" width="83" height="28" align="middle"></a> <a href="https://ardavanshamroshan.github.io/"><img src=".github/profile/docs.svg" alt="Packages & guides" width="172" height="28" align="middle"></a> <a href="https://www.youtube.com/@larapods"><img src=".github/profile/visuals/youtube.svg" alt="YouTube" width="106" height="28" align="middle"></a>
 
-I build microservices in **Go** and **Laravel** at **HamrahGold**. Previously, I led teams at **Arka** and **IraCode**.
+**Backend Engineer** · I build distributed systems and microservices with **Go**, **PHP (Laravel)** and **Python (FastAPI)**.
 
 ## <img src=".github/profile/visuals/terminal.svg" alt="" width="28" align="middle"> Tech stack
 
@@ -30,9 +30,9 @@ I build microservices in **Go** and **Laravel** at **HamrahGold**. Previously, I
 
 ## <img src=".github/profile/visuals/logo-python.svg" alt="" width="24" align="middle"> Python packages
 
-<a href="https://github.com/ardavanshamroshan/forge-kit/stargazers"><img src="https://img.shields.io/github/stars/ardavanshamroshan/forge-kit?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for forge-kit" width="62" height="20" align="middle"></a> &nbsp; **[Forge Kit](https://github.com/ardavanshamroshan/forge-kit)** · Build modular FastAPI apps with a [CLI](https://github.com/ardavanshamroshan/forge-console) and a shared [runtime](https://github.com/ardavanshamroshan/forge-runtime).  
-<a href="https://github.com/ardavanshamroshan/pydd/stargazers"><img src="https://img.shields.io/github/stars/ardavanshamroshan/pydd?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for pydd" width="62" height="20" align="middle"></a> &nbsp; **[pydd](https://github.com/ardavanshamroshan/pydd)** · Inspect Python objects in FastAPI, Flask and Django with [dd()](https://pypi.org/project/pydd-web/).  
-<a href="https://github.com/ardavanshamroshan/pydump/stargazers"><img src="https://img.shields.io/github/stars/ardavanshamroshan/pydump?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for pydump" width="62" height="20" align="middle"></a> &nbsp; **[pydump](https://github.com/ardavanshamroshan/pydump)** · Print nested objects and call sites in the terminal. [PyPI](https://pypi.org/project/pydump-dd/)
+<a href="https://github.com/ardavanshamroshan/forge-kit/stargazers"><img src="https://img.shields.io/github/stars/ardavanshamroshan/forge-kit?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for forge-kit" width="62" height="20" align="middle"></a> <a href="https://github.com/ardavanshamroshan/forge-kit"><img src=".github/profile/forge.svg" alt="FastAPI" width="85" height="20" align="middle"></a> &nbsp; **[Forge Kit](https://github.com/ardavanshamroshan/forge-kit)** · Build modular FastAPI apps with a [CLI](https://github.com/ardavanshamroshan/forge-console) and a shared [runtime](https://github.com/ardavanshamroshan/forge-runtime).<br>
+<a href="https://github.com/ardavanshamroshan/pydd/stargazers"><img src="https://img.shields.io/github/stars/ardavanshamroshan/pydd?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for pydd" width="62" height="20" align="middle"></a> <a href="https://pypi.org/project/pydd-web/"><img src=".github/profile/pypi.svg" alt="pydd-web on PyPI" width="85" height="20" align="middle"></a> &nbsp; **[pydd-web](https://pypi.org/project/pydd-web/)** · Inspect objects in FastAPI, Flask and Django with `dd()`. [Source](https://github.com/ardavanshamroshan/pydd)<br>
+<a href="https://github.com/ardavanshamroshan/pydump/stargazers"><img src="https://img.shields.io/github/stars/ardavanshamroshan/pydump?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for pydump" width="62" height="20" align="middle"></a> <a href="https://pypi.org/project/pydump-dd/"><img src=".github/profile/pypi.svg" alt="pydump-dd on PyPI" width="85" height="20" align="middle"></a> &nbsp; **[pydump-dd](https://pypi.org/project/pydump-dd/)** · Print nested objects and call sites in the terminal using only the Python standard library. [Source](https://github.com/ardavanshamroshan/pydump)
 
 ## <img src=".github/profile/visuals/guides.svg" alt="" width="24" align="middle"> Engineering guides
 
@@ -54,13 +54,3 @@ I build microservices in **Go** and **Laravel** at **HamrahGold**. Previously, I
 <img src=".github/profile/visuals/commits.svg" alt="228 commits on my public repositories, July to December 2026" width="390" align="middle"> <img src=".github/profile/visuals/stars.svg" alt="44 stars across 20 public repositories" width="390" align="middle">
 
 <sub>Snapshot · 22 December 2026 · Public repositories only · Forks excluded · Commits I authored on default branches.</sub>
-
-<details>
-<summary><strong>Experience and teaching</strong></summary>
-
-- **Arka Modern Technologies** · As Tech Lead and CTO, I built APIs for shopping, credit and repayments in Dareem.
-- **IraCode** · I led teams building crisis management and education platforms.
-- **Faraz E-Commerce** · I developed admissions APIs for Khuzestan Science & Technology Park.
-- **APA Cybersecurity Center** · I taught PHP and Laravel at Shahid Chamran University of Ahvaz.
-
-</details>

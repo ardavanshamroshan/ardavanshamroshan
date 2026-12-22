@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="94" height="22" viewBox="0 0 94 22" role="img" aria-label="Toolkit"><rect width="94" height="22" rx="5" fill="#3c3019"/><g transform="translate(7 4) scale(0.7)" color="#ffda85" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m10 1 8 4.5v9L10 19l-8-4.5v-9L10 1Zm0 18v-9L2 5.5M10 10l8-4.5M6 3.2l8.1 4.5"/></g><text x="26" y="15.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#ffda85">Toolkit</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="22" viewBox="0 0 94 22" role="img" aria-label="FastAPI">
+  <title>FastAPI</title>
+  <!-- FastAPI mark from Simple Icons, https://simpleicons.org/ -->
+  <rect width="94" height="22" rx="5" fill="#093D3A"/>
+  <path transform="translate(7 3) scale(0.666667)" fill="#74EFE0" d="M12 .0387C5.3729.0384.0003 5.3931 0 11.9988c-.001 6.6066 5.372 11.9628 12 11.9625 6.628.0003 12.001-5.3559 12-11.9625-.0003-6.6057-5.3729-11.9604-12-11.96m-.829 5.4153h7.55l-7.5805 5.3284h5.1828L5.279 18.5436q2.9466-6.5444 5.892-13.0896"/>
+  <text x="29" y="15.2" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#74EFE0">FastAPI</text>
+</svg>
