@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img" aria-label="AI skills"><title>AI skills</title><style>text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}.spark{transform-origin:20px 4.5px;animation:sparkle 3s ease-in-out infinite}@keyframes sparkle{50%{transform:scale(.6) rotate(45deg);opacity:.48}} @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<path d="M10 1.5 Q11 11 20 12 Q11 13 10 22.5 Q9 13 0 12 Q9 11 10 1.5" fill="#9b7aff"/><path class="spark" d="M20 0 Q20.2 4 24 4.5 Q20.2 5 20 9 Q19.8 5 16 4.5 Q19.8 4 20 0" fill="#df85fa"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="210" viewBox="0 0 400 210" role="img" aria-label="44 stars on public original projects"><title>44 stars on public original projects</title><style>text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}circle{transform-origin:87px 127px;animation:arrive 1s ease-out}@keyframes arrive{from{opacity:.2;transform:rotate(-135deg)}to{opacity:1;transform:rotate(-90deg)}} @media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="399" height="209" x=".5" y=".5" fill="#101925" stroke="#344052" rx="13"/><text x="20" y="30" text-anchor="start" font-size="17" fill="#f1f6fc" font-weight="700">GitHub stars</text>
+<text x="20" y="50" text-anchor="start" font-size="12" fill="#a9bdd4" font-weight="500">20 public repositories · Forks excluded</text>
+<circle cx="87" cy="127" r="52" stroke="#67d6ed" stroke-width="16" fill="none" transform="rotate(-90 87 127)" pathLength="100" stroke-dasharray="35.5636 100" stroke-dashoffset="0.0000"/><rect x="176" y="76" width="9" height="9" rx="2.5" fill="#67d6ed"/><text x="194" y="85" text-anchor="start" font-size="12.5" fill="#d7e4f3" font-weight="500">Filament File Explorer</text>
+<text x="379" y="85" text-anchor="end" font-size="14" fill="#f5f8ff" font-weight="700">16</text>
+<circle cx="87" cy="127" r="52" stroke="#a48bff" stroke-width="16" fill="none" transform="rotate(-90 87 127)" pathLength="100" stroke-dasharray="31.0182 100" stroke-dashoffset="-36.3636"/><rect x="176" y="104" width="9" height="9" rx="2.5" fill="#a48bff"/><text x="194" y="113" text-anchor="start" font-size="12.5" fill="#d7e4f3" font-weight="500">Database Engineering</text>
+<text x="379" y="113" text-anchor="end" font-size="14" fill="#f5f8ff" font-weight="700">14</text>
+<circle cx="87" cy="127" r="52" stroke="#ffb35a" stroke-width="16" fill="none" transform="rotate(-90 87 127)" pathLength="100" stroke-dasharray="17.3818 100" stroke-dashoffset="-68.1818"/><rect x="176" y="132" width="9" height="9" rx="2.5" fill="#ffb35a"/><text x="194" y="141" text-anchor="start" font-size="12.5" fill="#d7e4f3" font-weight="500">pydd + pydump</text>
+<text x="379" y="141" text-anchor="end" font-size="14" fill="#f5f8ff" font-weight="700">8</text>
+<circle cx="87" cy="127" r="52" stroke="#54d6a0" stroke-width="16" fill="none" transform="rotate(-90 87 127)" pathLength="100" stroke-dasharray="12.8364 100" stroke-dashoffset="-86.3636"/><rect x="176" y="160" width="9" height="9" rx="2.5" fill="#54d6a0"/><text x="194" y="169" text-anchor="start" font-size="12.5" fill="#d7e4f3" font-weight="500">Other projects</text>
+<text x="379" y="169" text-anchor="end" font-size="14" fill="#f5f8ff" font-weight="700">6</text>
+<text x="87" y="132" text-anchor="middle" font-size="32" fill="#f6f9ff" font-weight="700">44</text>
+<text x="87" y="149" text-anchor="middle" font-size="10" fill="#a9bdd4" font-weight="700">STARS</text>
+
+</svg>
