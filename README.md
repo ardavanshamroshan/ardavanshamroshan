@@ -5,8 +5,8 @@
 ## <img src=".github/profile/visuals/terminal.svg" alt="" width="28" align="middle"> Tech stack
 
 <img src=".github/profile/visuals/stack-go.svg" alt="Go" width="70" height="30" align="middle"> <img src=".github/profile/visuals/stack-php.svg" alt="PHP" width="79" height="30" align="middle"> <img src=".github/profile/visuals/stack-laravel.svg" alt="Laravel" width="97" height="30" align="middle"> <img src=".github/profile/visuals/stack-python.svg" alt="Python" width="94" height="30" align="middle"> <img src=".github/profile/visuals/stack-fastapi.svg" alt="FastAPI" width="100" height="30" align="middle"> <img src=".github/profile/visuals/stack-git.svg" alt="Git" width="67" height="30" align="middle">  
-<img src=".github/profile/visuals/stack-filament.svg" alt="Filament" width="103" height="30" align="middle"> <img src=".github/profile/visuals/stack-livewire.svg" alt="Livewire" width="103" height="30" align="middle"> <img src=".github/profile/visuals/stack-javascript.svg" alt="JavaScript" width="114" height="30" align="middle"> <img src=".github/profile/visuals/stack-alpinedotjs.svg" alt="Alpine.js" width="102" height="30" align="middle"> <img src=".github/profile/visuals/stack-tailwindcss.svg" alt="Tailwind CSS" width="130" height="30" align="middle">  
-<img src=".github/profile/visuals/stack-postgresql.svg" alt="PostgreSQL" width="124" height="30" align="middle"> <img src=".github/profile/visuals/stack-mysql.svg" alt="MySQL" width="94" height="30" align="middle"> <img src=".github/profile/visuals/stack-redis.svg" alt="Redis" width="86" height="30" align="middle"> <img src=".github/profile/visuals/stack-docker.svg" alt="Docker" width="96" height="30" align="middle"> <img src=".github/profile/visuals/stack-linux.svg" alt="Linux" width="87" height="30" align="middle"> <img src=".github/profile/visuals/stack-githubactions.svg" alt="GitHub Actions" width="143" height="30" align="middle">
+<img src=".github/profile/visuals/stack-filament.svg?v=2" alt="Filament" width="103" height="30" align="middle"> <img src=".github/profile/visuals/stack-livewire.svg" alt="Livewire" width="103" height="30" align="middle"> <img src=".github/profile/visuals/stack-javascript.svg" alt="JavaScript" width="114" height="30" align="middle"> <img src=".github/profile/visuals/stack-alpinedotjs.svg" alt="Alpine.js" width="102" height="30" align="middle"> <img src=".github/profile/visuals/stack-tailwindcss.svg" alt="Tailwind CSS" width="130" height="30" align="middle">  
+<img src=".github/profile/visuals/stack-postgresql.svg" alt="PostgreSQL" width="124" height="30" align="middle"> <img src=".github/profile/visuals/stack-mysql.svg?v=2" alt="MySQL" width="94" height="30" align="middle"> <img src=".github/profile/visuals/stack-redis.svg" alt="Redis" width="86" height="30" align="middle"> <img src=".github/profile/visuals/stack-docker.svg" alt="Docker" width="96" height="30" align="middle"> <img src=".github/profile/visuals/stack-linux.svg" alt="Linux" width="87" height="30" align="middle"> <img src=".github/profile/visuals/stack-githubactions.svg" alt="GitHub Actions" width="143" height="30" align="middle">
 
 ## <img src=".github/profile/visuals/logo-laravel.svg" alt="" width="24" align="middle"> Laravel & Filament
 
@@ -43,7 +43,7 @@
 
 ## <img src=".github/profile/visuals/community.svg" alt="" width="24" align="middle"> Community & publishing
 
-<img src=".github/profile/visuals/logo-filament.svg" alt="" width="20" align="middle"> &nbsp; **[Filament](https://filamentphp.com/plugins/ardavan-shamroshan-file-explorer)** · Media File Explorer for Filament 4 and 5.  
+<img src=".github/profile/visuals/logo-filament.svg?v=2" alt="" width="20" align="middle"> &nbsp; **[Filament](https://filamentphp.com/plugins/ardavan-shamroshan-file-explorer)** · Media File Explorer for Filament 4 and 5.  
 <img src=".github/profile/visuals/logo-packagist.svg" alt="" width="20" align="middle"> &nbsp; **[Packagist](https://packagist.org/packages/ardavan/filament-file-explorer)** · Install the plugin with Composer.  
 <img src=".github/profile/visuals/logo-youtube.svg" alt="" width="20" align="middle"> &nbsp; **[YouTube](https://www.youtube.com/@larapods)** · I teach Laravel in Persian on [Larapods](https://www.youtube.com/watch?v=ckVvxz8DCyI).  
 <img src=".github/profile/visuals/laravel-news.svg" alt="" width="20" align="middle"> &nbsp; **[Laravel News](https://laravel-news.com/community)** · I submitted [my Eloquent N+1 example](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders) for review.  
@@ -51,6 +51,6 @@
 
 ## <img src=".github/profile/visuals/stats.svg" alt="" width="24" align="middle"> GitHub activity
 
-<img src=".github/profile/visuals/commits.svg" alt="228 commits on my public repositories, July to December 2026" width="390" align="middle"> <img src=".github/profile/visuals/stars.svg" alt="44 stars across 20 public repositories" width="390" align="middle">
+<img src=".github/profile/visuals/commits.svg" alt="228 commits on my public repositories, July to December 2026" width="390" align="middle"> <img src=".github/profile/visuals/stars.svg?v=2" alt="44 stars across 20 public repositories" width="390" align="middle">
 
 <sub>Snapshot · 22 December 2026 · Public repositories only · Forks excluded · Commits I authored on default branches.</sub>
