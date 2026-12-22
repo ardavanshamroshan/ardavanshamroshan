@@ -1,13 +1,17 @@
-# Ardavan Shamroshan
+<div align="center">
+  <img src=".github/readme/banner.png" alt="Ardavan Shamroshan" width="100%">
+</div>
 
-I’m a **Software Engineer at HamrahGold**, where I build microservices in **Go and PHP (Laravel)**. I’m especially interested in how distributed systems handle stale reads and retries.
+<p align="center"><a href="#laravel-tools-i-maintain">Laravel tools</a> · <a href="#laravel-for-go-contributions">Laravel for Go</a> · <a href="#checkout-case-study">Checkout case study</a> · <a href="#experience-and-teaching">Experience</a></p>
+
+I’m **Ardavan Shamroshan**, a **Software Engineer at HamrahGold**, where I build microservices in **Go and PHP (Laravel)**. I write about what happens when a database replica falls behind or a client retries a purchase after losing the response.
 
 [Portfolio](https://ardavanshamroshan.ir/) · [LinkedIn](https://www.linkedin.com/in/ardavanshamroshan/) · [Email](mailto:ardavanshamroshan@yahoo.com) · [Packages and guides](https://ardavanshamroshan.github.io/)
 
 ## Laravel tools I maintain
 
 **[Filament File Explorer](https://github.com/ardavanshamroshan/filament-file-explorer)** lets people browse folders, upload files and pick attachments for a record in Filament 4 and 5. It uses Spatie Media Library.  
-[See the interface](https://ardavanshamroshan.github.io/filament-file-explorer/#screenshots) · [Install the plugin](https://filamentphp.com/plugins/ardavan-shamroshan-file-explorer) · [3,600+ Packagist downloads](https://packagist.org/packages/ardavan/filament-file-explorer)
+[See the interface](https://ardavanshamroshan.github.io/filament-file-explorer/#screenshots) · [Install the plugin](https://filamentphp.com/plugins/ardavan-shamroshan-file-explorer) · [Packagist](https://packagist.org/packages/ardavan/filament-file-explorer)
 
 **[Laravel Quality](https://github.com/ardavanshamroshan/laravel-quality)** is a set of eight skills for Codex and Cursor. Start with a read-only review, then try the Eloquent example. Loading customers up front cuts 21 queries to 2 for the same 20 orders.  
 [Install the review skill](https://github.com/ardavanshamroshan/laravel-quality#start-with-a-read-only-review) · [Run the example](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders) · [راهنمای فارسی](https://ardavanshamroshan.github.io/ai-skills/fa/skills/laravel-quality)
@@ -25,9 +29,21 @@ I’m a **Software Engineer at HamrahGold**, where I build microservices in **Go
 **[What happens when a checkout request arrives twice?](https://github.com/ardavanshamroshan/ardavanshamroshan/blob/main/notes/checkout-retries.md)**  
 A customer buys the last item and loses the connection. Should a retry say “sold out”? I walk through the transaction, the unique index and the tests in [iSib Store](https://github.com/ardavanshamroshan/isib-store), my Laravel sample storefront.
 
+### Reproduce the retry
+
+In a [local iSib Store checkout](https://github.com/ardavanshamroshan/isib-store#installation) configured for testing, run the two [idempotency scenarios](https://github.com/ardavanshamroshan/isib-store/blob/main/tests/Feature/Checkout/IdempotencyTest.php).
+
+```bash
+php artisan test --filter=Idempotency
+```
+
+Replaying the same purchase should return the original order ID. Reusing the key for a different product should return HTTP 409. Both tests check what happened to stock.
+
 ## Experience and teaching
 
 As **Tech Lead and CTO at Arka Modern Technologies**, I built APIs connecting shopping, credit and repayments in Dareem. At **IraCode**, I led development teams working on crisis management and education platforms.
+
+I publish practical guides to [database transactions](https://ardavanshamroshan.github.io/database-engineering-fundumentals/fundamentals/02-acid), [system design](https://ardavanshamroshan.github.io/system-design/) and [SOLID in Python](https://github.com/ardavanshamroshan/designpatterns).
 
 <details>
 <summary>Earlier roles, Python tools and AI workflows</summary>
