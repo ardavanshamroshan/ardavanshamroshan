@@ -1,58 +1,47 @@
-<div align="center">
-  <img src=".github/readme/banner.png" alt="Ardavan Shamroshan" width="100%">
-</div>
+<a href="https://ardavanshamroshan.ir/"><img src=".github/profile/portfolio.svg" alt="Portfolio" width="101" height="28" align="middle"></a> <a href="https://www.linkedin.com/in/ardavanshamroshan/"><img src=".github/profile/linkedin.svg" alt="LinkedIn" width="101" height="28" align="middle"></a> <a href="mailto:ardavanshamroshan@yahoo.com"><img src=".github/profile/email.svg" alt="Email" width="83" height="28" align="middle"></a> <a href="https://ardavanshamroshan.github.io/"><img src=".github/profile/docs.svg" alt="Packages & guides" width="172" height="28" align="middle"></a>
 
-<p align="center"><a href="#laravel-tools-i-maintain">Laravel tools</a> · <a href="#laravel-for-go-contributions">Laravel for Go</a> · <a href="#checkout-case-study">Checkout case study</a> · <a href="#experience-and-teaching">Experience</a></p>
+I build microservices in **Go** and **Laravel** at **HamrahGold**. Previously, I led teams at **Arka** and **IraCode**.
 
-I’m **Ardavan Shamroshan**, a **Software Engineer at HamrahGold**, where I build microservices in **Go and PHP (Laravel)**. I write about what happens when a database replica falls behind or a client retries a purchase after losing the response.
+## Laravel & Filament
 
-[Portfolio](https://ardavanshamroshan.ir/) · [LinkedIn](https://www.linkedin.com/in/ardavanshamroshan/) · [Email](mailto:ardavanshamroshan@yahoo.com) · [Packages and guides](https://ardavanshamroshan.github.io/)
+<a href="https://filamentphp.com/plugins/ardavan-shamroshan-file-explorer"><img src=".github/profile/plugin.svg" alt="Plugin" width="94" height="22" align="middle"></a> &nbsp; **[Filament File Explorer](https://github.com/ardavanshamroshan/filament-file-explorer)** · Folders and uploads for each record. [Screenshots](https://ardavanshamroshan.github.io/filament-file-explorer/#screenshots)  
+<a href="https://github.com/ardavanshamroshan/isib-store"><img src=".github/profile/checkout.svg" alt="Example" width="94" height="22" align="middle"></a> &nbsp; **[iSib Store](https://github.com/ardavanshamroshan/isib-store)** · How do you [retry a checkout](https://github.com/ardavanshamroshan/ardavanshamroshan/blob/main/notes/checkout-retries.md) without creating a second order?
 
-## Laravel tools I maintain
+## AI skills for Codex & Cursor
 
-**[Filament File Explorer](https://github.com/ardavanshamroshan/filament-file-explorer)** lets people browse folders, upload files and pick attachments for a record in Filament 4 and 5. It uses Spatie Media Library.  
-[See the interface](https://ardavanshamroshan.github.io/filament-file-explorer/#screenshots) · [Install the plugin](https://filamentphp.com/plugins/ardavan-shamroshan-file-explorer) · [Packagist](https://packagist.org/packages/ardavan/filament-file-explorer)
-
-**[Laravel Quality](https://github.com/ardavanshamroshan/laravel-quality)** is a set of eight skills for Codex and Cursor. Start with a read-only review, then try the Eloquent example. Loading customers up front cuts 21 queries to 2 for the same 20 orders.  
-[Install the review skill](https://github.com/ardavanshamroshan/laravel-quality#start-with-a-read-only-review) · [Run the example](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders) · [راهنمای فارسی](https://ardavanshamroshan.github.io/ai-skills/fa/skills/laravel-quality)
+<a href="https://github.com/ardavanshamroshan/laravel-quality#install"><img src=".github/profile/laravel.svg" alt="10 skills" width="94" height="22" align="middle"></a> &nbsp; **[Laravel Quality](https://github.com/ardavanshamroshan/laravel-quality)** · Review PHP changes and catch N+1 queries. [21 queries → 2](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders)  
+<a href="https://github.com/ardavanshamroshan/fastapi-quality#install"><img src=".github/profile/fastapi.svg" alt="8 skills" width="94" height="22" align="middle"></a> &nbsp; **[FastAPI Quality](https://github.com/ardavanshamroshan/fastapi-quality)** · Spot blocking calls in async routes and plan API migrations.  
+<a href="https://github.com/ardavanshamroshan/model-routing"><img src=".github/profile/routing.svg" alt="Routing" width="94" height="22" align="middle"></a> &nbsp; **[Model Routing](https://github.com/ardavanshamroshan/model-routing)** · Choose a model and reasoning level for a coding task.
 
 ## Laravel for Go contributions
 
-- **Replica lag** · I reproduced a stale read on PostgreSQL that let a user join an archived team. I [proposed sending only the affected validation queries to the primary](https://github.com/laravel/go-framework/pull/730).
-- **Concurrent writes** · I [reported a race in `model.Sync`](https://github.com/laravel/go-framework/issues/763) that left a post with no tags even though each editor kept one and both saves succeeded.
-- **Error handling** · I proposed fixes for [lost listener errors after an insert](https://github.com/laravel/go-framework/pull/729) and [a maintenance page returning 200 instead of 503](https://github.com/laravel/go-framework/pull/699).
+<a href="https://github.com/laravel/go-framework/pull/730"><img src=".github/profile/730.svg" alt="PR #730" width="94" height="22" align="middle"></a> &nbsp; [Use the primary database for `Unique` and `Exists` when replicas lag](https://github.com/laravel/go-framework/pull/730)  
+<a href="https://github.com/laravel/go-framework/pull/729"><img src=".github/profile/729.svg" alt="PR #729" width="94" height="22" align="middle"></a> &nbsp; [Preserve errors from `Created` listeners in `FirstOrCreate` and `UpdateOrCreate`](https://github.com/laravel/go-framework/pull/729)  
+<a href="https://github.com/laravel/go-framework/issues/763"><img src=".github/profile/763.svg" alt="Issue #763" width="94" height="22" align="middle"></a> &nbsp; [Concurrent `model.Sync` calls can remove every tag from a post](https://github.com/laravel/go-framework/issues/763)  
+<a href="https://github.com/laravel/go-framework/issues/771"><img src=".github/profile/771.svg" alt="Issue #771" width="94" height="22" align="middle"></a> &nbsp; [Copying a null value into one JSON key can erase the document in PostgreSQL](https://github.com/laravel/go-framework/issues/771)
 
 [All pull requests](https://github.com/laravel/go-framework/pulls?q=is%3Apr+author%3Aardavanshamroshan) · [Issue reports](https://github.com/laravel/go-framework/issues?q=is%3Aissue+author%3Aardavanshamroshan)
 
-## Checkout case study
+## Python packages
 
-**[What happens when a checkout request arrives twice?](https://github.com/ardavanshamroshan/ardavanshamroshan/blob/main/notes/checkout-retries.md)**  
-A customer buys the last item and loses the connection. Should a retry say “sold out”? I walk through the transaction, the unique index and the tests in [iSib Store](https://github.com/ardavanshamroshan/isib-store), my Laravel sample storefront.
+<a href="https://github.com/ardavanshamroshan/forge-kit"><img src=".github/profile/forge.svg" alt="Toolkit" width="94" height="22" align="middle"></a> &nbsp; **[Forge Kit](https://github.com/ardavanshamroshan/forge-kit)** · Build modular FastAPI apps with a [CLI](https://github.com/ardavanshamroshan/forge-console) and a shared [runtime](https://github.com/ardavanshamroshan/forge-runtime).  
+<a href="https://pypi.org/project/pydd-web/"><img src=".github/profile/browser.svg" alt="Browser" width="94" height="22" align="middle"></a> &nbsp; **[pydd](https://github.com/ardavanshamroshan/pydd)** · Inspect Python objects in FastAPI, Flask and Django with `dd()`.  
+<a href="https://pypi.org/project/pydump-dd/"><img src=".github/profile/terminal.svg" alt="Terminal" width="94" height="22" align="middle"></a> &nbsp; **[pydump](https://github.com/ardavanshamroshan/pydump)** · Print nested objects and call sites with no third-party dependencies.
 
-### Reproduce the retry
+## Engineering guides
 
-In a [local iSib Store checkout](https://github.com/ardavanshamroshan/isib-store#installation) configured for testing, run the two [idempotency scenarios](https://github.com/ardavanshamroshan/isib-store/blob/main/tests/Feature/Checkout/IdempotencyTest.php).
-
-```bash
-php artisan test --filter=Idempotency
-```
-
-Replaying the same purchase should return the original order ID. Reusing the key for a different product should return HTTP 409. Both tests check what happened to stock.
-
-## Experience and teaching
-
-As **Tech Lead and CTO at Arka Modern Technologies**, I built APIs connecting shopping, credit and repayments in Dareem. At **IraCode**, I led development teams working on crisis management and education platforms.
-
-I publish practical guides to [database transactions](https://ardavanshamroshan.github.io/database-engineering-fundumentals/fundamentals/02-acid), [system design](https://ardavanshamroshan.github.io/system-design/) and [SOLID in Python](https://github.com/ardavanshamroshan/designpatterns).
+- **[Database engineering](https://github.com/ardavanshamroshan/database-engineering-fundumentals)** · What happens if a transfer stops after the debit?
+- **[System design](https://ardavanshamroshan.github.io/system-design/)** · What changes when every service talks to every other service?
+- **[AI skills handbook](https://ardavanshamroshan.github.io/ai-skills/)** · Coding workflows in English and [فارسی](https://github.com/ardavanshamroshan/ai-skills/blob/main/docs/fa/index.md).
 
 <details>
-<summary>Earlier roles, Python tools and AI workflows</summary>
+<summary><strong>Experience and teaching</strong></summary>
 
-- **Faraz E-Commerce** · I developed REST APIs for admissions at Khuzestan Science & Technology Park.
+- **Arka Modern Technologies** · As Tech Lead and CTO, I built APIs for shopping, credit and repayments in Dareem.
+- **IraCode** · I led teams building crisis management and education platforms.
+- **Faraz E-Commerce** · I developed admissions APIs for Khuzestan Science & Technology Park.
 - **APA Cybersecurity Center** · I taught PHP and Laravel at Shahid Chamran University of Ahvaz.
-- **Python** · [Forge Kit](https://github.com/ardavanshamroshan/forge-kit) scaffolds FastAPI apps with a shared [runtime](https://github.com/ardavanshamroshan/forge-runtime) and [CLI](https://github.com/ardavanshamroshan/forge-console). [pydd](https://pypi.org/project/pydd-web/) and [pydump](https://pypi.org/project/pydump-dd/) bring Laravel-style `dd()` to the browser and terminal.
-- **AI workflows** · [Model Routing](https://github.com/ardavanshamroshan/model-routing) recommends a model for a coding task. [Farsi RTL](https://github.com/ardavanshamroshan/ai-skills/tree/main/farsi-rtl-responses) keeps Persian prose readable alongside code.
+
+I teach Laravel in Persian on [Larapods](https://www.youtube.com/watch?v=ckVvxz8DCyI) and publish [SOLID exercises in Python](https://github.com/ardavanshamroshan/designpatterns).
 
 </details>
-
-I teach Laravel in Persian on [Larapods](https://www.youtube.com/watch?v=ckVvxz8DCyI) and write [English and Persian guides to AI tools](https://ardavanshamroshan.github.io/ai-skills/).
