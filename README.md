@@ -111,8 +111,10 @@ I merged 13 pull requests across my Forge projects, including changes to [migrat
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/terminal.svg" alt="" width="22" height="22" align="absmiddle"> Tech stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/grid/stack-dark.svg">
-  <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/grid/stack.svg" alt="Languages — Go, PHP, Python, JavaScript. Frameworks — Gin, Echo, Fiber, Django, FastAPI, Laravel, Filament, Livewire, Alpine.js, Tailwind CSS. Databases — PostgreSQL, MySQL, Redis. Messaging — RabbitMQ, Apache Kafka. DevOps — Docker, Linux, Git, GitHub Actions." width="100%">
+  <source media="(max-width: 555px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/compact-grid/stack-mobile-dark.svg">
+  <source media="(max-width: 555px)" srcset="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/compact-grid/stack-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/compact-grid/stack-dark.svg">
+  <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/compact-grid/stack.svg" alt="Languages — Go, PHP, Python, JavaScript. Frameworks — Gin, Echo, Fiber, Django, FastAPI, Laravel, Filament, Livewire, Alpine.js, Tailwind CSS. Databases — PostgreSQL, MySQL, Redis. Messaging — RabbitMQ, Apache Kafka. DevOps — Docker, Linux, Git, GitHub Actions." width="100%">
 </picture>
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/stats.svg" alt="" width="22" height="22" align="absmiddle"> GitHub stats
