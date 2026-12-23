@@ -24,8 +24,10 @@
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/issue-icon.svg" alt="" width="21" height="21" align="absmiddle"> Laravel for Go issues
 
-<a href="https://github.com/laravel/go-framework/issues/771"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/771.svg" alt="Issue #771" width="94" height="22" align="absmiddle"></a> &nbsp; [Updating one JSON key could erase the entire PostgreSQL document](https://github.com/laravel/go-framework/issues/771)  
-My report led to [Go PR #817](https://github.com/laravel/go-framework/pull/817) and the [merged Rust fix #1423](https://github.com/laravel/rust-framework/pull/1423).
+<a href="https://github.com/laravel/go-framework/issues/771"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/771.svg" alt="Issue #771" width="94" height="22" align="absmiddle"></a> &nbsp; **[PostgreSQL JSON data loss in Laravel Go](https://github.com/laravel/go-framework/issues/771)**  
+I found and reproduced a bug where copying a `NULL` nickname into one JSON field could erase all of a user’s preferences. I [proposed a fix and wrote a regression test](https://github.com/ardavanshamroshan/go-framework/pull/1).
+
+[Go PR #817](https://github.com/laravel/go-framework/pull/817) uses the same `COALESCE` fix. Laravel Rust [merged the fix in PR #1423](https://github.com/laravel/rust-framework/pull/1423), citing my report.
 
 <a href="https://github.com/laravel/go-framework/issues/791"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/791.svg" alt="Issue #791" width="94" height="22" align="absmiddle"></a> &nbsp; [MySQL and MariaDB can copy the new timestamp instead of the original](https://github.com/laravel/go-framework/issues/791)  
 <a href="https://github.com/laravel/go-framework/issues/763"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/763.svg" alt="Issue #763" width="94" height="22" align="absmiddle"></a> &nbsp; [Concurrent `model.Sync` calls can remove every tag from a post](https://github.com/laravel/go-framework/issues/763)  
