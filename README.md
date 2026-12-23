@@ -2,42 +2,51 @@
 
 **Backend engineer · Distributed systems & developer tools**
 
-I build microservices in Go, PHP (Laravel) and Python (FastAPI). I focus on data consistency when clients retry requests, replicas lag or writes overlap.
+I build microservices in Go, PHP (Laravel) and Python (FastAPI). I focus on data consistency when requests repeat, replicas lag or writes overlap.
 
-I maintain open-source packages, contribute to Laravel Go and write practical engineering guides.
-
-<a href="https://ardavanshamroshan.ir/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/portfolio.svg" alt="Portfolio" width="102" height="34" align="absmiddle"></a> <a href="https://www.linkedin.com/in/ardavanshamroshan/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/linkedin.svg" alt="LinkedIn" width="103" height="34" align="absmiddle"></a> <a href="https://www.youtube.com/@larapods"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/youtube.svg" alt="YouTube" width="106" height="34" align="absmiddle"></a> <a href="https://ardavanshamroshan.ir/#posts"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/blog.svg" alt="Blog" width="78" height="34" align="absmiddle"></a> <a href="mailto:ardavanshamroshan@yahoo.com"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/email.svg" alt="Email" width="83" height="34" align="absmiddle"></a>
+[Portfolio](https://ardavanshamroshan.ir/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/ardavanshamroshan/) &nbsp;·&nbsp; [Blog](https://ardavanshamroshan.ir/#posts) &nbsp;·&nbsp; [Email](mailto:ardavanshamroshan@yahoo.com)
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/projects.svg" alt="" width="22" height="22" align="absmiddle"> Featured projects
 
-- <a href="https://github.com/ardavanshamroshan/filament-file-explorer"><img src="https://img.shields.io/github/stars/ardavanshamroshan/filament-file-explorer?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for filament-file-explorer" width="62" height="20" align="absmiddle"></a> &nbsp; **[Filament File Explorer](https://github.com/ardavanshamroshan/filament-file-explorer)** · Manage uploads and pick attachments per record in Filament 4 and 5. [Screenshots](https://ardavanshamroshan.github.io/filament-file-explorer/#screenshots)
-- <a href="https://github.com/ardavanshamroshan/laravel-quality"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/curated/skills.svg" alt="10 skills" width="64" height="20" align="absmiddle"></a> &nbsp; **[Laravel Quality](https://github.com/ardavanshamroshan/laravel-quality)** · Find N+1 queries and refactor PHP with Codex or Cursor. [N+1 demo](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders)
-- <a href="https://github.com/ardavanshamroshan/isib-store"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/curated/case.svg" alt="Laravel" width="64" height="20" align="absmiddle"></a> &nbsp; **[iSib Store](https://github.com/ardavanshamroshan/isib-store)** · Checkout case study with safe retries, inventory locks and payment webhooks.
-- <a href="https://github.com/ardavanshamroshan/forge-kit"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/curated/api.svg" alt="FastAPI" width="64" height="20" align="absmiddle"></a> &nbsp; **[Forge Kit](https://github.com/ardavanshamroshan/forge-kit)** · Generate modular Python apps with dependency injection, migrations and a CLI.
-
-## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/pr-icon.svg" alt="" width="21" height="21" align="absmiddle"> Open source contributions
-
-**Laravel Go & Rust · PostgreSQL JSON updates**
-
-I reproduced a data loss bug in Laravel Go. Updating one JSON field from a nullable column could erase the entire document. I [proposed a fix and added a regression test in my fork](https://github.com/ardavanshamroshan/go-framework/pull/1).
-
-- <a href="https://github.com/laravel/go-framework/issues/771"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/approved.svg" alt="Approved" width="98" height="23" align="absmiddle"></a> &nbsp; **[Go issue #771](https://github.com/laravel/go-framework/issues/771)** · The Laravel team approved my report and marked it **P1**.
-- <a href="https://github.com/laravel/rust-framework/pull/1423"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/merged.svg" alt="Merged" width="98" height="23" align="absmiddle"></a> &nbsp; **[Rust PR #1423](https://github.com/laravel/rust-framework/pull/1423)** · Taylor Otwell merged the Rust port, which cites my report.
-- <a href="https://github.com/laravel/go-framework/pull/817"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/open-pr.svg" alt="Open PR" width="98" height="23" align="absmiddle"></a> &nbsp; **[Go PR #817](https://github.com/laravel/go-framework/pull/817)** · The upstream patch uses the same `COALESCE` approach I proposed.
-
-<a href="https://github.com/laravel/go-framework/pulls?q=is%3Apr+author%3Aardavanshamroshan"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/pr-link.svg" alt="PRs" width="75" height="28" align="absmiddle"></a> <a href="https://github.com/laravel/go-framework/issues?q=is%3Aissue+author%3Aardavanshamroshan"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/issues-link.svg" alt="Issues" width="90" height="28" align="absmiddle"></a> &nbsp; <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-go.svg" alt="" width="32" height="25" align="absmiddle"> **My Laravel Go contributions** · 6 pull requests and 8 issues
-
-- <a href="https://github.com/laravel/go-framework/issues/839"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/overview/issue-839.svg" alt="Issue #839" width="94" height="22" align="absmiddle"></a> &nbsp; Replica lag in `Unique` and `Exists` validation · [PR #730](https://github.com/laravel/go-framework/pull/730)
-- <a href="https://github.com/laravel/go-framework/issues/842"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/overview/issue-842.svg" alt="Issue #842" width="94" height="22" align="absmiddle"></a> &nbsp; Listener errors in `FirstOrCreate` and `UpdateOrCreate` · [PR #729](https://github.com/laravel/go-framework/pull/729)
-- <a href="https://github.com/laravel/go-framework/issues/841"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/overview/issue-841.svg" alt="Issue #841" width="94" height="22" align="absmiddle"></a> &nbsp; HTTP status when `WithBody` serves a file or stream · [PR #699](https://github.com/laravel/go-framework/pull/699)
-- <a href="https://github.com/laravel/go-framework/issues/843"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/overview/issue-843.svg" alt="Issue #843" width="94" height="22" align="absmiddle"></a> &nbsp; Repeated response headers in `AssertHeaderContains` · [PR #697](https://github.com/laravel/go-framework/pull/697)
+- **[Filament File Explorer](https://github.com/ardavanshamroshan/filament-file-explorer)** — Manage folders, uploads and attachments for each Filament record.
+- **[Laravel Quality](https://github.com/ardavanshamroshan/laravel-quality)** — Ten skills for finding N+1 queries and refactoring PHP in Codex and Cursor.
+- **[iSib Store](https://github.com/ardavanshamroshan/isib-store)** — A Laravel checkout that handles retries without selling the same item twice.
+- **[Forge Kit](https://github.com/ardavanshamroshan/forge-kit)** — Scaffold FastAPI services with dependency injection, migrations and a CLI.
 
 <details>
-<summary>More Laravel Go reports, proposed fixes and follow-up commits</summary>
+<summary>Screenshots, demo and tutorial</summary>
 
-- <a href="https://github.com/laravel/go-framework/issues/791"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/791.svg" alt="Issue #791" width="94" height="22" align="absmiddle"></a> &nbsp; [MySQL and MariaDB can copy the wrong timestamp](https://github.com/laravel/go-framework/issues/791) · [Confirmed](https://github.com/laravel/go-framework/issues/791#issuecomment-7951493561)
-- <a href="https://github.com/laravel/go-framework/issues/763"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/763.svg" alt="Issue #763" width="94" height="22" align="absmiddle"></a> &nbsp; [Concurrent `model.Sync` calls can remove every tag](https://github.com/laravel/go-framework/issues/763) · [My proposed fix](https://github.com/ardavanshamroshan/go-framework/pull/2)
-- <a href="https://github.com/laravel/go-framework/issues/764"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/764.svg" alt="Issue #764" width="94" height="22" align="absmiddle"></a> &nbsp; [Restocking with `model.Increment` can leave search results stale](https://github.com/laravel/go-framework/issues/764) · [Confirmed](https://github.com/laravel/go-framework/issues/764#issuecomment-7867224411)
+- [Filament File Explorer screenshots](https://ardavanshamroshan.github.io/filament-file-explorer/#screenshots)
+- [Eloquent N+1 demo](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders) — Load 20 orders and their customers in 2 queries instead of 21.
+- [Larapods video tutorial](https://www.youtube.com/watch?v=ckVvxz8DCyI) — Laravel in Persian.
+
+</details>
+
+## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/pr-icon.svg" alt="" width="21" height="21" align="absmiddle"> Laravel Go & Rust
+
+I reproduced a **PostgreSQL data loss bug** in Laravel Go. Updating a single JSON field from a nullable column could erase the entire document. I proposed a fix and wrote a regression test.
+
+Laravel approved [my report #771](https://github.com/laravel/go-framework/issues/771) as **P1**. Taylor Otwell merged the [Rust port](https://github.com/laravel/rust-framework/pull/1423) that cites my report. The upstream [Go PR](https://github.com/laravel/go-framework/pull/817) is still open.
+
+<details>
+<summary>Laravel Go history · 9 issues and 6 pull requests</summary>
+
+[All issues](https://github.com/laravel/go-framework/issues?q=is%3Aissue+author%3Aardavanshamroshan) · [All pull requests](https://github.com/laravel/go-framework/pulls?q=is%3Apr+author%3Aardavanshamroshan)
+
+**Bug reports**
+
+- Replies can disappear after chat history is pruned · [Issue #844](https://github.com/laravel/go-framework/issues/844)
+- PostgreSQL JSON data loss · [Issue #771](https://github.com/laravel/go-framework/issues/771) · [Fix and test in my fork](https://github.com/ardavanshamroshan/go-framework/pull/1)
+- Incorrect timestamps in MySQL and MariaDB · [Issue #791](https://github.com/laravel/go-framework/issues/791) · [Confirmation](https://github.com/laravel/go-framework/issues/791#issuecomment-7951493561)
+- Concurrent updates can remove every tag · [Issue #763](https://github.com/laravel/go-framework/issues/763) · [Proposed fix](https://github.com/ardavanshamroshan/go-framework/pull/2)
+- Stale search results after restocking · [Issue #764](https://github.com/laravel/go-framework/issues/764) · [Confirmation](https://github.com/laravel/go-framework/issues/764#issuecomment-7867224411)
+
+**Reports with related pull requests**
+
+- Replica lag during validation · [Issue #839](https://github.com/laravel/go-framework/issues/839) · [PR #730](https://github.com/laravel/go-framework/pull/730)
+- Listener errors when creating records · [Issue #842](https://github.com/laravel/go-framework/issues/842) · [PR #729](https://github.com/laravel/go-framework/pull/729)
+- HTTP status codes for files and streams · [Issue #841](https://github.com/laravel/go-framework/issues/841) · [PR #699](https://github.com/laravel/go-framework/pull/699)
+- Repeated response headers in tests · [Issue #843](https://github.com/laravel/go-framework/issues/843) · [PR #697](https://github.com/laravel/go-framework/pull/697)
 
 **Other proposals** · [#724 Sparse form indexes](https://github.com/laravel/go-framework/pull/724) · [#696 Malformed JSON in HTTP fakes](https://github.com/laravel/go-framework/pull/696)
 
@@ -47,39 +56,55 @@ Taylor Otwell co-authored two follow-up commits with Amp, covering [read replica
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-python.svg" alt="" width="21" height="21" align="absmiddle"> Python packages & tools
 
-- <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/curated/cli.svg" alt="CLI" width="64" height="20" align="absmiddle"> &nbsp; **[Forge Console](https://github.com/ardavanshamroshan/forge-console)** · Generate modules and run migrations from the command line.
-- <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/curated/runtime.svg" alt="Runtime" width="64" height="20" align="absmiddle"> &nbsp; **[Forge Runtime](https://github.com/ardavanshamroshan/forge-runtime)** · Manage service providers, dependency injection and application startup.
-- <a href="https://github.com/ardavanshamroshan/pydd"><img src="https://img.shields.io/github/stars/ardavanshamroshan/pydd?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for pydd" width="62" height="20" align="absmiddle"></a> &nbsp; **[pydd-web](https://github.com/ardavanshamroshan/pydd)** · Inspect objects in the browser with FastAPI, Flask or Django. <a href="https://pypi.org/project/pydd-web/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/pypi.svg" alt="pydd-web on PyPI" width="85" height="20" align="absmiddle"></a>
-- <a href="https://github.com/ardavanshamroshan/pydump"><img src="https://img.shields.io/github/stars/ardavanshamroshan/pydump?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for pydump" width="62" height="20" align="absmiddle"></a> &nbsp; **[pydump-dd](https://github.com/ardavanshamroshan/pydump)** · Print nested objects and call sites in the terminal. <a href="https://pypi.org/project/pydump-dd/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/pypi.svg" alt="pydump-dd on PyPI" width="85" height="20" align="absmiddle"></a>
+- **[Forge Console](https://github.com/ardavanshamroshan/forge-console)** — Generate modules and run migrations.
+- **[Forge Runtime](https://github.com/ardavanshamroshan/forge-runtime)** — Manage service providers and application startup.
+- **[pydd-web](https://github.com/ardavanshamroshan/pydd)** — Inspect Python objects in the browser with FastAPI, Flask or Django.
+- **[pydump-dd](https://github.com/ardavanshamroshan/pydump)** — Explore nested objects and call sites in the terminal.
 
-<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/merged.svg" alt="Merged" width="98" height="23" align="absmiddle"> &nbsp; **13 PRs across my Forge repositories** · [Migrations](https://github.com/ardavanshamroshan/forge-kit/pull/3) · [CLI templates](https://github.com/ardavanshamroshan/forge-console/pull/5) · [Authorization](https://github.com/ardavanshamroshan/forge-runtime/pull/2)
+<details>
+<summary>PyPI packages and Forge pull requests</summary>
+
+Install [pydd-web](https://pypi.org/project/pydd-web/) or [pydump-dd](https://pypi.org/project/pydump-dd/) from PyPI.
+
+I merged 13 pull requests across my Forge projects, including changes to [migrations](https://github.com/ardavanshamroshan/forge-kit/pull/3), [CLI templates](https://github.com/ardavanshamroshan/forge-console/pull/5) and [authorization](https://github.com/ardavanshamroshan/forge-runtime/pull/2).
+
+</details>
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/spark.svg" alt="" width="21" height="21" align="absmiddle"> AI engineering skills
 
-- <a href="https://github.com/ardavanshamroshan/fastapi-quality"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/curated/eight.svg" alt="8 skills" width="64" height="20" align="absmiddle"></a> &nbsp; **[FastAPI Quality](https://github.com/ardavanshamroshan/fastapi-quality)** · Review async endpoints, check migrations and refactor Python code.
-- <a href="https://github.com/ardavanshamroshan/model-routing"><img src="https://img.shields.io/github/stars/ardavanshamroshan/model-routing?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for model-routing" width="62" height="20" align="absmiddle"></a> &nbsp; **[Model Routing](https://github.com/ardavanshamroshan/model-routing)** · Choose a model and reasoning level for each coding task in Codex or Cursor.
-- <a href="https://github.com/ardavanshamroshan/ai-skills"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/curated/guide.svg" alt="Guide" width="64" height="20" align="absmiddle"></a> &nbsp; **[AI Skills Handbook](https://github.com/ardavanshamroshan/ai-skills)** · Coding workflows in [English](https://ardavanshamroshan.github.io/ai-skills/) and [فارسی](https://github.com/ardavanshamroshan/ai-skills/blob/main/docs/fa/index.md).
+- **[FastAPI Quality](https://github.com/ardavanshamroshan/fastapi-quality)** — Eight skills for reviewing async endpoints, migrations and Python code.
+- **[Model Routing](https://github.com/ardavanshamroshan/model-routing)** — Choose a model and reasoning level for tasks in Codex or Cursor.
+- **[AI Skills Handbook](https://github.com/ardavanshamroshan/ai-skills)** — Practical coding workflows in English and Persian.
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/guides.svg" alt="" width="22" height="22" align="absmiddle"> Engineering guides & labs
 
-- <a href="https://github.com/ardavanshamroshan/database-engineering-fundumentals"><img src="https://img.shields.io/github/stars/ardavanshamroshan/database-engineering-fundumentals?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for database-engineering-fundumentals" width="62" height="20" align="absmiddle"></a> &nbsp; **[Database Engineering](https://github.com/ardavanshamroshan/database-engineering-fundumentals)** · Recover a transfer that stops after the debit. [4 SQL exercises](https://ardavanshamroshan.github.io/database-engineering-fundumentals/fundamentals/)
-- <a href="https://github.com/ardavanshamroshan/system-design"><img src="https://img.shields.io/github/stars/ardavanshamroshan/system-design?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for system-design" width="62" height="20" align="absmiddle"></a> &nbsp; **[System Design](https://ardavanshamroshan.github.io/system-design/)** · Why can a reminder arrive twice? [9 recovery tests](https://ardavanshamroshan.github.io/system-design/labs/notification) · [فارسی](https://ardavanshamroshan.github.io/system-design/fa/labs/notification)
-- <a href="https://github.com/ardavanshamroshan/designpatterns"><img src="https://img.shields.io/github/stars/ardavanshamroshan/designpatterns?style=flat&amp;label=stars&amp;labelColor=303b4b&amp;color=238636" alt="GitHub stars for designpatterns" width="62" height="20" align="absmiddle"></a> &nbsp; **[Design Patterns](https://github.com/ardavanshamroshan/designpatterns)** · Learn SOLID with five runnable Python examples.
+- **[Database Engineering](https://github.com/ardavanshamroshan/database-engineering-fundumentals)** — Recover a transfer that stops after the debit.
+- **[System Design](https://ardavanshamroshan.github.io/system-design/)** — Trace why a reminder arrives twice and test the fix.
+- **[Design Patterns](https://github.com/ardavanshamroshan/designpatterns)** — Explore SOLID with five runnable Python examples.
+
+<details>
+<summary>Exercises, Persian editions and FastAPI course projects</summary>
+
+- [Four SQL exercises](https://ardavanshamroshan.github.io/database-engineering-fundumentals/fundamentals/)
+- [System Design source](https://github.com/ardavanshamroshan/system-design) · Nine recovery tests · [English](https://ardavanshamroshan.github.io/system-design/labs/notification) · [فارسی](https://ardavanshamroshan.github.io/system-design/fa/labs/notification)
+- AI Skills Handbook · [English](https://ardavanshamroshan.github.io/ai-skills/) · [فارسی](https://github.com/ardavanshamroshan/ai-skills/blob/main/docs/fa/index.md)
 
 **FastAPI course projects**
 
-- <a href="https://github.com/ardavanshamroshan/fastapi-blog"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/curated/api.svg" alt="FastAPI" width="64" height="20" align="absmiddle"></a> &nbsp; **[FastAPI Blog](https://github.com/ardavanshamroshan/fastapi-blog)** · Build a blog API and render pages on the server.
-- <a href="https://github.com/ardavanshamroshan/fastpanel"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/curated/api.svg" alt="FastAPI" width="64" height="20" align="absmiddle"></a> &nbsp; **[FastPanel](https://github.com/ardavanshamroshan/fastpanel)** · Build the backend for an e-commerce admin panel.
+- **[FastAPI Blog](https://github.com/ardavanshamroshan/fastapi-blog)** — Build a blog API with server-rendered pages.
+- **[FastPanel](https://github.com/ardavanshamroshan/fastpanel)** — Build the backend for an e-commerce admin panel.
 
-<a href="https://ardavanshamroshan.github.io/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/docs.svg" alt="Packages & guides" width="172" height="28" align="absmiddle"></a>
+[Browse all packages and guides](https://ardavanshamroshan.github.io/)
+
+</details>
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-laravel.svg" alt="" width="21" height="21" align="absmiddle"> Publications & listings
 
-- <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/recognition/published.svg" alt="Published" width="98" height="23" align="absmiddle"> &nbsp; <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/laravel-news.svg" alt="" width="20" height="20" align="absmiddle"> **[Laravel News](https://laravel-news.com/community/why-one-order-can-hide-an-eloquent-n1-problem-20671)** · Why one order can hide an Eloquent N+1 problem
-- <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/recognition/listed.svg" alt="Listed" width="98" height="23" align="absmiddle"> &nbsp; <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/logo-filament.svg" alt="" width="20" height="20" align="absmiddle"> **[Filament](https://filamentphp.com/plugins/ardavan-shamroshan-file-explorer)** · Media File Explorer for Filament 4 and 5
-- <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/recognition/published.svg" alt="Published" width="98" height="23" align="absmiddle"> &nbsp; <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-packagist.svg" alt="" width="19" height="19" align="absmiddle"> **[Packagist](https://packagist.org/packages/ardavan/filament-file-explorer)** · Filament File Explorer · 3,664 downloads
-- <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/recognition/published.svg" alt="Published" width="98" height="23" align="absmiddle"> &nbsp; <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-youtube.svg" alt="" width="20" height="20" align="absmiddle"> **[YouTube](https://www.youtube.com/@larapods)** · [Larapods](https://www.youtube.com/watch?v=ckVvxz8DCyI) · Laravel tutorials in Persian
-- <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/recognition/submitted.svg" alt="Submitted" width="98" height="23" align="absmiddle"> &nbsp; <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/made-with-laravel.webp" alt="" width="20" height="20" align="absmiddle"> **[Made with Laravel](https://madewithlaravel.com/plugins)** · Filament File Explorer submitted for review
+<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/laravel-news.svg" alt="" width="20" height="20" align="absmiddle"> &nbsp; [Laravel News](https://laravel-news.com/community/why-one-order-can-hide-an-eloquent-n1-problem-20671) · Why one order can hide an Eloquent N+1 problem  
+<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/logo-filament.svg" alt="" width="20" height="20" align="absmiddle"> &nbsp; [Filament](https://filamentphp.com/plugins/ardavan-shamroshan-file-explorer) · Media File Explorer for Filament 4 and 5  
+<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-packagist.svg" alt="" width="19" height="19" align="absmiddle"> &nbsp; [Packagist](https://packagist.org/packages/ardavan/filament-file-explorer) · Filament File Explorer, 3,664 downloads  
+<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-youtube.svg" alt="" width="20" height="20" align="absmiddle"> &nbsp; [YouTube](https://www.youtube.com/@larapods) · Larapods tutorials in Persian  
+<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/made-with-laravel.webp" alt="" width="20" height="20" align="absmiddle"> &nbsp; [Made with Laravel](https://madewithlaravel.com/plugins) · Filament File Explorer submitted for review
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/terminal.svg" alt="" width="22" height="22" align="absmiddle"> Stack & frameworks
 
@@ -90,6 +115,6 @@ Taylor Otwell co-authored two follow-up commits with Amp, covering [read replica
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/stats.svg" alt="" width="22" height="22" align="absmiddle"> GitHub stats
 
-<a href="https://github.com/ardavanshamroshan?tab=overview"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/curated/activity.svg" alt="986 GitHub contributions in 2026 through December 23" width="352" height="186" align="absmiddle"></a> <a href="https://github.com/ardavanshamroshan?tab=repositories"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/stars.svg" alt="46 stars on 20 public non-fork repositories" width="352" height="186" align="absmiddle"></a>
+<a href="https://github.com/ardavanshamroshan?tab=overview"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/overview-latest/activity.svg" alt="1,006 GitHub contributions in 2026 through December 23" width="352" height="186" align="absmiddle"></a> <a href="https://github.com/ardavanshamroshan?tab=repositories"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/stars.svg" alt="46 stars on 20 public non-fork repositories" width="352" height="186" align="absmiddle"></a>
 
 <sub>Snapshot · 23 December 2026 · Contributions include private activity. Stars exclude forks. Download count from Packagist.</sub>
