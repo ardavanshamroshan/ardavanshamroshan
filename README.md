@@ -84,8 +84,8 @@ Taylor Otwell co-authored two follow-up commits with Amp, covering [read replica
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/terminal.svg" alt="" width="22" height="22" align="absmiddle"> Stack & frameworks
 
 <picture>
-  <source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/frameworks/stack-compact.svg" width="329" height="260">
-  <img alt="Go, Gin, Echo, Fiber, Python, Django, FastAPI, PHP, Laravel, Filament, Livewire, JavaScript, Alpine.js, Tailwind CSS, PostgreSQL, MySQL, Redis, RabbitMQ, Apache Kafka, Docker, Linux, Git, GitHub Actions" src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/frameworks/stack.svg" width="758" height="128">
+  <source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/stack-groups/stack-compact.svg" width="348" height="521">
+  <img alt="Languages — Go, PHP, Python, JavaScript. Frameworks — Gin, Echo, Fiber, Django, FastAPI, Laravel, Filament, Livewire, Alpine.js, Tailwind CSS. Databases — PostgreSQL, MySQL, Redis. Messaging — RabbitMQ, Apache Kafka. DevOps — Docker, Linux, Git, GitHub Actions." src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/stack-groups/stack.svg" width="708" height="274">
 </picture>
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/stats.svg" alt="" width="22" height="22" align="absmiddle"> GitHub stats
