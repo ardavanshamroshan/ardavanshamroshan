@@ -58,10 +58,10 @@ Taylor Otwell co-authored two follow-up commits with Amp, covering [read replica
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-python.svg" alt="" width="21" height="21" align="absmiddle"> Python packages & tools
 
-- **[Forge Console](https://github.com/ardavanshamroshan/forge-console)** — Generate modules and run migrations.
-- **[Forge Runtime](https://github.com/ardavanshamroshan/forge-runtime)** — Manage service providers and application startup.
-- **[pydd-web](https://github.com/ardavanshamroshan/pydd)** — Inspect Python objects in the browser with FastAPI, Flask or Django.
-- **[pydump-dd](https://github.com/ardavanshamroshan/pydump)** — Explore nested objects and call sites in the terminal.
+- <a href="https://github.com/ardavanshamroshan/forge-console"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" height="20" align="absmiddle" alt="FastAPI "><strong>Forge Console</strong></a> — Generate modules and run migrations.
+- <a href="https://github.com/ardavanshamroshan/forge-runtime"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" height="20" align="absmiddle" alt="FastAPI "><strong>Forge Runtime</strong></a> — Manage service providers and application startup.
+- <a href="https://github.com/ardavanshamroshan/pydd"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/pypi.svg" width="27" height="20" align="absmiddle" alt="PyPI "><strong>pydd-web</strong></a> — Inspect Python objects in the browser with FastAPI, Flask or Django.
+- <a href="https://github.com/ardavanshamroshan/pydump"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/pypi.svg" width="27" height="20" align="absmiddle" alt="PyPI "><strong>pydump-dd</strong></a> — Explore nested objects and call sites in the terminal.
 
 <details>
 <summary>PyPI packages and Forge pull requests</summary>
