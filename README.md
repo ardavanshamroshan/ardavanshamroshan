@@ -74,15 +74,15 @@ I merged 13 pull requests across my Forge projects, including changes to [migrat
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/spark.svg" alt="" width="21" height="21" align="absmiddle"> AI engineering skills
 
-- **[FastAPI Quality](https://github.com/ardavanshamroshan/fastapi-quality)** — Eight skills for reviewing async endpoints, migrations and Python code.
-- **[Model Routing](https://github.com/ardavanshamroshan/model-routing)** — Choose a model and reasoning level for tasks in Codex or Cursor.
-- **[AI Skills Handbook](https://github.com/ardavanshamroshan/ai-skills)** — Practical coding workflows in English and Persian.
+- <a href="https://github.com/ardavanshamroshan/fastapi-quality"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" height="20" align="absmiddle" alt=""><strong>FastAPI Quality</strong></a> — Eight skills for reviewing async endpoints, migrations and Python code.
+- <a href="https://github.com/ardavanshamroshan/model-routing"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/guide-icons/routing.svg" width="27" height="20" align="absmiddle" alt=""><strong>Model Routing</strong></a> — Choose a model and reasoning level for tasks in Codex or Cursor.
+- <a href="https://github.com/ardavanshamroshan/ai-skills"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/guide-icons/handbook.svg" width="27" height="20" align="absmiddle" alt=""><strong>AI Skills Handbook</strong></a> — Practical coding workflows in English and Persian.
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/guides.svg" alt="" width="22" height="22" align="absmiddle"> Engineering guides & labs
 
-- **[Database Engineering](https://github.com/ardavanshamroshan/database-engineering-fundumentals)** — Recover a transfer that stops after the debit.
-- **[System Design](https://ardavanshamroshan.github.io/system-design/)** — Trace why a reminder arrives twice and test the fix.
-- **[Design Patterns](https://github.com/ardavanshamroshan/designpatterns)** — Explore SOLID with five runnable Python examples.
+- <a href="https://github.com/ardavanshamroshan/database-engineering-fundumentals"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/guide-icons/database.svg" width="27" height="20" align="absmiddle" alt=""><strong>Database Engineering</strong></a> — Recover a transfer that stops after the debit.
+- <a href="https://ardavanshamroshan.github.io/system-design/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/guide-icons/architecture.svg" width="27" height="20" align="absmiddle" alt=""><strong>System Design</strong></a> — Trace why a reminder arrives twice and test the fix.
+- <a href="https://github.com/ardavanshamroshan/designpatterns"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/guide-icons/layers.svg" width="27" height="20" align="absmiddle" alt=""><strong>Design Patterns</strong></a> — Explore SOLID with five runnable Python examples.
 
 <details>
 <summary>Exercises, Persian editions and FastAPI course projects</summary>
