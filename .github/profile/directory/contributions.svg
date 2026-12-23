@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="115" height="28" viewBox="0 0 115 28" role="img"><title>PRs &amp; issues</title>
+<style>svg{color:#168450} text{fill:#273748} @media(prefers-color-scheme:dark){svg{color:#43c581} text{fill:#dce7f3}}</style>
+<rect x=".5" y="2.5" width="114" height="23" rx="11.5" stroke="currentColor" stroke-opacity=".44" fill="currentColor" fill-opacity=".08"/>
+<g transform="translate(9 7) scale(.7)" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"><circle cx="4" cy="4" r="2.2"/><circle cx="4" cy="16" r="2.2"/><circle cx="16" cy="16" r="2.2"/><path d="M4 6v8M16 14V8q0-4-4-4H9l3-3M9 4l3 3"/></g>
+<text font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" x="28" y="18.3" font-size="12.5" font-weight="550">PRs &amp; issues</text></svg>

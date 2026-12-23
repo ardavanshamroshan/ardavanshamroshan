@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="69" height="28" viewBox="0 0 69 28" role="img"><title>Docs</title>
+<style>svg{color:#087f85} text{fill:#273748} @media(prefers-color-scheme:dark){svg{color:#36cabb} text{fill:#dce7f3}}</style>
+<rect x=".5" y="2.5" width="68" height="23" rx="11.5" stroke="currentColor" stroke-opacity=".44" fill="currentColor" fill-opacity=".08"/>
+<g transform="translate(9 7) scale(.7)" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"><path d="M10 5C8 3 4 3 1 4v12q4-1.6 9 1 5-2.6 9-1V4q-5-2-9 1v12"/></g>
+<text font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" x="28" y="18.3" font-size="12.5" font-weight="550">Docs</text></svg>

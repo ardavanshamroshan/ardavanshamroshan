@@ -8,12 +8,14 @@ I build microservices in Go, PHP (Laravel) and Python (FastAPI). I focus on data
 
 <a href="https://ardavanshamroshan.ir/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/intro/portfolio.svg" alt="Portfolio" align="absmiddle"></a> <a href="https://www.linkedin.com/in/ardavanshamroshan/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/intro/linkedin.svg" alt="LinkedIn" align="absmiddle"></a> <a href="https://ardavanshamroshan.ir/#posts"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/intro/blog.svg" alt="Blog" align="absmiddle"></a> <a href="https://laravel-news.com/@ardavanshamroshan"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/intro/laravel-news.svg" alt="Laravel News" align="absmiddle"></a> <a href="https://www.youtube.com/@larapods"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/intro/youtube.svg" alt="YouTube" align="absmiddle"></a> <a href="mailto:ardavanshamroshan@yahoo.com"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/intro/email.svg" alt="Email" align="absmiddle"></a>
 
+<a href="#-featured-projects" title="Projects"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/projects.svg" alt="Projects" align="absmiddle"></a> <a href="#-laravel-go--rust" title="PRs &amp; issues"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/contributions.svg" alt="PRs &amp; issues" align="absmiddle"></a> <a href="#-ai-engineering-skills" title="AI skills"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/ai.svg" alt="AI skills" align="absmiddle"></a> <a href="#-engineering-guides--labs" title="Docs"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/docs.svg" alt="Docs" align="absmiddle"></a> <a href="https://github.com/ardavanshamroshan/filament-file-explorer/pull/1#pullrequestreview-6481880533" title="Review of the Hebrew translation in Filament File Explorer"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/reviews.svg" alt="Reviews" align="absmiddle"></a>
+
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/projects.svg" alt="" width="22" align="absmiddle"> Featured projects
 
-- **[Filament File Explorer](https://github.com/ardavanshamroshan/filament-file-explorer)** — Manage folders, uploads and attachments for each Filament record.
-- **[Laravel Quality](https://github.com/ardavanshamroshan/laravel-quality)** — Ten skills for finding N+1 queries and refactoring PHP in Codex and Cursor.
-- **[iSib Store](https://github.com/ardavanshamroshan/isib-store)** — A Laravel checkout that handles retries without selling the same item twice.
-- **[Forge Kit](https://github.com/ardavanshamroshan/forge-kit)** — Scaffold FastAPI services with dependency injection, migrations and a CLI.
+- <a href="https://github.com/ardavanshamroshan/filament-file-explorer"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/filament.svg" width="27" align="absmiddle" alt=""><strong>Filament File Explorer</strong></a> — Manage folders, uploads and attachments for each Filament record.
+- <a href="https://github.com/ardavanshamroshan/laravel-quality"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel.svg" width="27" align="absmiddle" alt=""><strong>Laravel Quality</strong></a> — Ten skills for finding N+1 queries and refactoring PHP in Codex and Cursor.
+- <a href="https://github.com/ardavanshamroshan/isib-store"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel.svg" width="27" align="absmiddle" alt=""><strong>iSib Store</strong></a> — A Laravel checkout that handles retries without selling the same item twice.
+- <a href="https://github.com/ardavanshamroshan/forge-kit"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>Forge Kit</strong></a> — Scaffold FastAPI services with dependency injection, migrations and a CLI.
 
 <details>
 <summary>Screenshots, demo and tutorial</summary>
@@ -24,7 +26,7 @@ I build microservices in Go, PHP (Laravel) and Python (FastAPI). I focus on data
 
 </details>
 
-## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-laravel.svg" alt="" width="21" align="absmiddle"> Laravel Go & Rust
+## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-laravel.svg" alt="" width="22" align="absmiddle"> Laravel Go & Rust
 
 I reproduced a **PostgreSQL data loss bug** in Laravel Go. Updating one JSON key could erase the entire document.
 
@@ -58,7 +60,7 @@ Taylor Otwell co-authored two follow-up commits with Amp, covering [read replica
 
 </details>
 
-## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-python.svg" alt="" width="21" align="absmiddle"> Python packages & tools
+## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-python.svg" alt="" width="22" align="absmiddle"> Python packages & tools
 
 - <a href="https://github.com/ardavanshamroshan/forge-console"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt="FastAPI "><strong>Forge Console</strong></a> — Generate modules and run migrations.
 - <a href="https://github.com/ardavanshamroshan/forge-runtime"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt="FastAPI "><strong>Forge Runtime</strong></a> — Manage service providers and application startup.
@@ -74,17 +76,17 @@ I merged 13 pull requests across my Forge projects, including changes to [migrat
 
 </details>
 
-## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/spark.svg" alt="" width="21" align="absmiddle"> AI engineering skills
+## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/spark.svg" alt="" width="22" align="absmiddle"> AI engineering skills
 
 - <a href="https://github.com/ardavanshamroshan/fastapi-quality"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>FastAPI Quality</strong></a> — Eight skills for reviewing async endpoints, migrations and Python code.
-- <a href="https://github.com/ardavanshamroshan/model-routing"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/guide-icons/routing.svg" width="27" align="absmiddle" alt=""><strong>Model Routing</strong></a> — Choose a model and reasoning level for tasks in Codex or Cursor.
-- <a href="https://github.com/ardavanshamroshan/ai-skills"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/guide-icons/handbook.svg" width="27" align="absmiddle" alt=""><strong>AI Skills Handbook</strong></a> — Practical coding workflows in English and Persian.
+- <a href="https://github.com/ardavanshamroshan/model-routing"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/routing.svg" width="27" align="absmiddle" alt=""><strong>Model Routing</strong></a> — Choose a model and reasoning level for tasks in Codex or Cursor.
+- <a href="https://github.com/ardavanshamroshan/ai-skills"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/handbook.svg" width="27" align="absmiddle" alt=""><strong>AI Skills Handbook</strong></a> — Practical coding workflows in English and Persian.
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/guides.svg" alt="" width="22" align="absmiddle"> Engineering guides & labs
 
-- <a href="https://github.com/ardavanshamroshan/database-engineering-fundumentals"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/guide-icons/database.svg" width="27" align="absmiddle" alt=""><strong>Database Engineering</strong></a> — Recover a transfer that stops after the debit.
-- <a href="https://ardavanshamroshan.github.io/system-design/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/guide-icons/architecture.svg" width="27" align="absmiddle" alt=""><strong>System Design</strong></a> — Trace why a reminder arrives twice and test the fix.
-- <a href="https://github.com/ardavanshamroshan/designpatterns"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/guide-icons/layers.svg" width="27" align="absmiddle" alt=""><strong>Design Patterns</strong></a> — Explore SOLID with five runnable Python examples.
+- <a href="https://github.com/ardavanshamroshan/database-engineering-fundumentals"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/database.svg" width="27" align="absmiddle" alt=""><strong>Database Engineering</strong></a> — Recover a transfer that stops after the debit.
+- <a href="https://ardavanshamroshan.github.io/system-design/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/architecture.svg" width="27" align="absmiddle" alt=""><strong>System Design</strong></a> — Trace why a reminder arrives twice and test the fix.
+- <a href="https://github.com/ardavanshamroshan/designpatterns"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/layers.svg" width="27" align="absmiddle" alt=""><strong>Design Patterns</strong></a> — Explore SOLID with five runnable Python examples.
 
 <details>
 <summary>Exercises, Persian editions and FastAPI course projects</summary>
@@ -95,20 +97,20 @@ I merged 13 pull requests across my Forge projects, including changes to [migrat
 
 **FastAPI course projects**
 
-- **[FastAPI Blog](https://github.com/ardavanshamroshan/fastapi-blog)** — Build a blog API with server-rendered pages.
-- **[FastPanel](https://github.com/ardavanshamroshan/fastpanel)** — Build the backend for an e-commerce admin panel.
+- <a href="https://github.com/ardavanshamroshan/fastapi-blog"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>FastAPI Blog</strong></a> — Build a blog API with server-rendered pages.
+- <a href="https://github.com/ardavanshamroshan/fastpanel"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>FastPanel</strong></a> — Build the backend for an e-commerce admin panel.
 
 [Browse all packages and guides](https://ardavanshamroshan.github.io/)
 
 </details>
 
-## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-laravel.svg" alt="" width="21" align="absmiddle"> Publications & listings
+## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/publications.svg" alt="" width="22" align="absmiddle"> Publications & listings
 
-<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/clear/visuals/laravel-news.svg" alt="" width="20" align="absmiddle"> &nbsp; [Laravel News](https://laravel-news.com/community/why-one-order-can-hide-an-eloquent-n1-problem-20671) · Why one order can hide an Eloquent N+1 problem  
-<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/clear/fast/logo-filament.svg" alt="" width="20" align="absmiddle"> &nbsp; [Filament](https://filamentphp.com/plugins/ardavan-shamroshan-file-explorer) · Media File Explorer for Filament 4 and 5  
-<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-packagist.svg" alt="" width="19" align="absmiddle"> &nbsp; [Packagist](https://packagist.org/packages/ardavan/filament-file-explorer) · Filament File Explorer, 3,664 downloads  
-<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-youtube.svg" alt="" width="20" align="absmiddle"> &nbsp; [YouTube](https://www.youtube.com/@larapods) · Larapods tutorials in Persian  
-<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/made-with-laravel.webp" alt="" width="20" align="absmiddle"> &nbsp; [Made with Laravel](https://madewithlaravel.com/plugins) · Filament File Explorer submitted for review
+- <a href="https://laravel-news.com/community/why-one-order-can-hide-an-eloquent-n1-problem-20671"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel-news.svg" width="27" align="absmiddle" alt=""><strong>Laravel News</strong></a> — Why one order can hide an Eloquent N+1 problem
+- <a href="https://filamentphp.com/plugins/ardavan-shamroshan-file-explorer"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/filament.svg" width="27" align="absmiddle" alt=""><strong>Filament</strong></a> — Media File Explorer for Filament 4 and 5
+- <a href="https://packagist.org/packages/ardavan/filament-file-explorer"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/packagist.svg" width="27" align="absmiddle" alt=""><strong>Packagist</strong></a> — Filament File Explorer, 3,664 downloads
+- <a href="https://www.youtube.com/@larapods"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/youtube.svg" width="27" align="absmiddle" alt=""><strong>YouTube</strong></a> — Larapods tutorials in Persian
+- <a href="https://madewithlaravel.com/plugins"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/made-with-laravel.svg" width="27" align="absmiddle" alt=""><strong>Made with Laravel</strong></a> — Filament File Explorer submitted for review
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/clear/fast/terminal.svg" alt="" width="22" align="absmiddle"> Tech stack
 

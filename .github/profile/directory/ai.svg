@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="28" viewBox="0 0 82 28" role="img"><title>AI skills</title>
+<style>svg{color:#7249cc} text{fill:#273748} @media(prefers-color-scheme:dark){svg{color:#b599ff} text{fill:#dce7f3}}</style>
+<rect x=".5" y="2.5" width="81" height="23" rx="11.5" stroke="currentColor" stroke-opacity=".44" fill="currentColor" fill-opacity=".08"/>
+<g transform="translate(9 7) scale(.7)" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3Q8.5 10 15 11Q9 11.5 8 19Q7 12 1 11Q7 10 8 3Z" fill="currentColor"/><path d="M16 1v6m-3-3h6"/></g>
+<text font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" x="28" y="18.3" font-size="12.5" font-weight="550">AI skills</text></svg>

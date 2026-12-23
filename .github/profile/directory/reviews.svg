@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="28" viewBox="0 0 91 28" role="img"><title>Reviews</title>
+<style>svg{color:#1267bf} text{fill:#273748} @media(prefers-color-scheme:dark){svg{color:#61a8fb} text{fill:#dce7f3}}</style>
+<rect x=".5" y="2.5" width="90" height="23" rx="11.5" stroke="currentColor" stroke-opacity=".44" fill="currentColor" fill-opacity=".08"/>
+<g transform="translate(9 7) scale(.7)" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2h12q2 0 2 2v9q0 2-2 2h-6l-5 4v-4H4q-2 0-2-2V4q0-2 2-2Z"/><path d="m6.5 8.5 2.3 2.3 4.7-5"/></g>
+<text font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif" x="28" y="18.3" font-size="12.5" font-weight="550">Reviews</text></svg>
