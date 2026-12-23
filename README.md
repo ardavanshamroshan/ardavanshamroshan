@@ -12,13 +12,21 @@ I build microservices in Go, PHP (Laravel) and Python (FastAPI). I focus on data
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/projects.svg" alt="" width="22" align="absmiddle"> Featured projects
 
-- <a href="https://github.com/ardavanshamroshan/filament-file-explorer"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/filament.svg" width="27" align="absmiddle" alt=""><strong>Filament File Explorer</strong></a> — Manage folders, uploads and attachments for each Filament record.
-- <a href="https://github.com/ardavanshamroshan/laravel-quality"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel.svg" width="27" align="absmiddle" alt=""><strong>Laravel Quality</strong></a> — Ten skills for finding N+1 queries and refactoring PHP in Codex and Cursor.
-- <a href="https://github.com/ardavanshamroshan/isib-store"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel.svg" width="27" align="absmiddle" alt=""><strong>iSib Store</strong></a> — A Laravel checkout that handles retries without selling the same item twice.
-- <a href="https://github.com/ardavanshamroshan/forge-kit"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>Forge Kit</strong></a> — Scaffold FastAPI services with dependency injection, migrations and a CLI.
+- <a href="https://github.com/ardavanshamroshan/filament-file-explorer"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/filament.svg" width="27" align="absmiddle" alt=""><strong>Filament File Explorer</strong></a> — Organize files and attach uploads to records in Filament 4 and 5.&nbsp;<a href="https://ardavanshamroshan.github.io/filament-file-explorer/#screenshots" title="View Filament File Explorer screenshots"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/project-links/screenshots.svg" width="19" align="absmiddle" alt="View Filament File Explorer screenshots"></a>
+- <a href="https://github.com/ardavanshamroshan/laravel-quality"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel.svg" width="27" align="absmiddle" alt=""><strong>Laravel Quality</strong></a> — Ten Codex and Cursor skills for spotting N+1 queries and refactoring PHP.&nbsp;<a href="https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders" title="Run the Eloquent N+1 example"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/project-links/demo.svg" width="19" align="absmiddle" alt="Run the Eloquent N+1 example"></a>
+- <a href="https://github.com/ardavanshamroshan/isib-store"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel.svg" width="27" align="absmiddle" alt=""><strong>iSib Store</strong></a> — I built a modular Laravel store for digital goods. It handles checkout retries, locks stock, verifies payment webhooks and queues delivery.&nbsp;<a href="https://github.com/ardavanshamroshan/ardavanshamroshan/blob/main/notes/checkout-retries.md" title="Read the iSib Store checkout case study"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/project-links/case-study.svg" width="19" align="absmiddle" alt="Read the iSib Store checkout case study"></a>
+- <a href="https://github.com/ardavanshamroshan/forge-kit"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>Forge Kit</strong></a> — Scaffold FastAPI services with SQLAlchemy and Alembic.&nbsp;<a href="https://github.com/ardavanshamroshan/forge-kit#create-a-project" title="Create a project with Forge Kit"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/project-links/quickstart.svg" width="19" align="absmiddle" alt="Create a project with Forge Kit"></a>
 
 <details>
-<summary>Screenshots, demo and tutorial</summary>
+<summary>iSib Store case study and project demos</summary>
+
+**What if a customer buys the last item and loses the confirmation?**
+
+When the customer retries with the same idempotency key, checkout looks up the original order before checking stock. Even if the item has sold out, the customer gets the same order ID and stock drops only once.
+
+The [checkout test](https://github.com/ardavanshamroshan/isib-store/blob/main/tests/Feature/Checkout/IdempotencyTest.php) starts with five units. The first request returns HTTP 201 and leaves four. The retry returns HTTP 200 and still leaves four. [Read the design walkthrough](https://github.com/ardavanshamroshan/ardavanshamroshan/blob/main/notes/checkout-retries.md).
+
+**More examples**
 
 - [Filament File Explorer screenshots](https://ardavanshamroshan.github.io/filament-file-explorer/#screenshots)
 - [Eloquent N+1 demo](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders) — Load 20 orders and their customers in 2 queries instead of 21.
@@ -26,7 +34,7 @@ I build microservices in Go, PHP (Laravel) and Python (FastAPI). I focus on data
 
 </details>
 
-## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-laravel.svg" alt="" width="22" align="absmiddle"> Open source contributions
+## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/contribution-icons/open.svg" alt="" width="22" align="absmiddle"> Open source contributions
 
 I reproduced a **PostgreSQL data loss bug** in Laravel Go. Updating one JSON key could erase the entire document.
 
