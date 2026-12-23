@@ -109,10 +109,8 @@ I merged 13 pull requests across my Forge projects, including changes to [migrat
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/terminal.svg" alt="" width="22" height="22" align="absmiddle"> Tech stack
 
 <picture>
-<source media="(max-width: 860px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/minimal/stack-compact-dark.svg" width="328" height="528">
-<source media="(max-width: 860px)" srcset="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/minimal/stack-compact.svg" width="328" height="528">
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/minimal/stack-dark.svg" width="728" height="246">
-<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/minimal/stack.svg" alt="Languages — Go, PHP, Python, JavaScript. Frameworks — Gin, Echo, Fiber, Django, FastAPI, Laravel, Filament, Livewire, Alpine.js, Tailwind CSS. Databases — PostgreSQL, MySQL, Redis. Messaging — RabbitMQ, Apache Kafka. DevOps — Docker, Linux, Git, GitHub Actions." width="728" height="246">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/grid/stack-dark.svg">
+  <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/grid/stack.svg" alt="Languages — Go, PHP, Python, JavaScript. Frameworks — Gin, Echo, Fiber, Django, FastAPI, Laravel, Filament, Livewire, Alpine.js, Tailwind CSS. Databases — PostgreSQL, MySQL, Redis. Messaging — RabbitMQ, Apache Kafka. DevOps — Docker, Linux, Git, GitHub Actions." width="100%">
 </picture>
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/stats.svg" alt="" width="22" height="22" align="absmiddle"> GitHub stats
