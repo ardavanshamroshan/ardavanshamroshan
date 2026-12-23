@@ -22,21 +22,23 @@ I build microservices in Go, PHP (Laravel) and Python (FastAPI). I focus on data
 
 </details>
 
-## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/pr-icon.svg" alt="" width="21" height="21" align="absmiddle"> Laravel Go & Rust
+## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-laravel.svg" alt="" width="21" height="21" align="absmiddle"> Laravel Go & Rust
 
-I reproduced a **PostgreSQL data loss bug** in Laravel Go. Updating a single JSON field from a nullable column could erase the entire document. I proposed a fix and wrote a regression test.
+I reproduced a **PostgreSQL data loss bug** in Laravel Go. Updating one JSON key could erase the entire document.
 
-Laravel approved [my report #771](https://github.com/laravel/go-framework/issues/771) as **P1**. Taylor Otwell merged the [Rust port](https://github.com/laravel/rust-framework/pull/1423) that cites my report. The upstream [Go PR](https://github.com/laravel/go-framework/pull/817) is still open.
+- <a href="https://github.com/laravel/go-framework/issues/771"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/contributions/approved.svg" alt="" width="59" height="22" align="absmiddle"><strong>Go issue #771</strong></a> — Laravel approved my report and marked it **P1**.
+- <a href="https://github.com/ardavanshamroshan/go-framework/pull/1"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/contributions/test.svg" alt="" width="59" height="22" align="absmiddle"><strong>Fix and test in my fork</strong></a> — I added a regression test for updates with null values.
+- <a href="https://github.com/laravel/rust-framework/pull/1423"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/contributions/merged.svg" alt="" width="59" height="22" align="absmiddle"><strong>Rust PR #1423</strong></a> — Taylor Otwell merged the Rust port, which cites my report.
+- <a href="https://github.com/laravel/go-framework/pull/817"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/contributions/open.svg" alt="" width="59" height="22" align="absmiddle"><strong>Go PR #817</strong></a> — The upstream PR uses my proposed approach and is still open.
 
 <details>
 <summary>Laravel Go history · 9 issues and 6 pull requests</summary>
 
 [All issues](https://github.com/laravel/go-framework/issues?q=is%3Aissue+author%3Aardavanshamroshan) · [All pull requests](https://github.com/laravel/go-framework/pulls?q=is%3Apr+author%3Aardavanshamroshan)
 
-**Bug reports**
+**Other bug reports**
 
 - Replies can disappear after chat history is pruned · [Issue #844](https://github.com/laravel/go-framework/issues/844)
-- PostgreSQL JSON data loss · [Issue #771](https://github.com/laravel/go-framework/issues/771) · [Fix and test in my fork](https://github.com/ardavanshamroshan/go-framework/pull/1)
 - Incorrect timestamps in MySQL and MariaDB · [Issue #791](https://github.com/laravel/go-framework/issues/791) · [Confirmation](https://github.com/laravel/go-framework/issues/791#issuecomment-7951493561)
 - Concurrent updates can remove every tag · [Issue #763](https://github.com/laravel/go-framework/issues/763) · [Proposed fix](https://github.com/ardavanshamroshan/go-framework/pull/2)
 - Stale search results after restocking · [Issue #764](https://github.com/laravel/go-framework/issues/764) · [Confirmation](https://github.com/laravel/go-framework/issues/764#issuecomment-7867224411)
