@@ -14,10 +14,10 @@ I build microservices in Go, PHP (Laravel) and Python (FastAPI). I focus on data
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/projects.svg" alt="" width="22" align="absmiddle"> Featured projects
 
-- <a href="https://github.com/ardavanshamroshan/filament-file-explorer"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/filament.svg" width="27" align="absmiddle" alt=""><strong>Filament File Explorer</strong></a>&ensp;—&ensp;Organize files and attach uploads to records in Filament&nbsp;4&nbsp;and&nbsp;5.
-- <a href="https://github.com/ardavanshamroshan/laravel-quality"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel.svg" width="27" align="absmiddle" alt=""><strong>Laravel Quality</strong></a>&ensp;—&ensp;Ten skills to audit Laravel modules, clean up PHP, refactor code and write regression tests.&nbsp;<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/spark.svg" alt="AI skills" title="AI skills" width="19" align="absmiddle">
-- <a href="https://github.com/ardavanshamroshan/isib-store"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel.svg" width="27" align="absmiddle" alt=""><strong>iSib Store</strong></a>&ensp;—&ensp;My modular Laravel store locks stock, verifies payment webhooks and queues delivery. A checkout retry returns the original order.
-- <a href="https://github.com/ardavanshamroshan/forge-kit"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>Forge Kit</strong></a>&ensp;—&ensp;Generate a modular FastAPI app with async SQLAlchemy, Alembic, Redis and my Forge core and CLI.&nbsp;<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/projects.svg" alt="Project" title="Project" width="19" align="absmiddle">
+- <a href="https://github.com/ardavanshamroshan/filament-file-explorer"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/filament.svg" width="27" align="absmiddle" alt=""><strong>Filament File Explorer</strong></a>&ensp;—&ensp;Organize and attach files to records in Filament&nbsp;4&nbsp;and&nbsp;5.
+- <a href="https://github.com/ardavanshamroshan/laravel-quality"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel.svg" width="27" align="absmiddle" alt=""><strong>Laravel Quality</strong></a>&ensp;—&ensp;10 skills for Laravel audits, PHP cleanup, refactoring and regression tests.&nbsp;<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/spark.svg" alt="AI skills" title="AI skills" width="19" align="absmiddle">
+- <a href="https://github.com/ardavanshamroshan/isib-store"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel.svg" width="27" align="absmiddle" alt=""><strong>iSib Store</strong></a>&ensp;—&ensp;A Laravel store that prevents duplicate orders on retries.
+- <a href="https://github.com/ardavanshamroshan/forge-kit"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>Forge Kit</strong></a>&ensp;—&ensp;Generate modular FastAPI apps with async SQLAlchemy, Alembic and Redis.&nbsp;<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/modern/projects.svg" alt="Project" title="Project" width="19" align="absmiddle">
 
 <details>
 <summary>iSib Store case study and project&nbsp;demos</summary>
@@ -26,15 +26,17 @@ I build microservices in Go, PHP (Laravel) and Python (FastAPI). I focus on data
 
 **What if a customer buys the last item and loses the confirmation?**
 
-When the customer retries with the same idempotency key, checkout looks up the original order before checking stock. Even if the item has sold out, the customer gets the same order ID and stock drops only once.
+On a retry, checkout looks up the original order by idempotency key before checking stock. Even if the item has sold out, the customer gets the same order ID and stock drops only once.
 
 The [checkout test](https://github.com/ardavanshamroshan/isib-store/blob/main/tests/Feature/Checkout/IdempotencyTest.php) starts with five units. The first request returns HTTP&nbsp;201 and leaves four. The retry returns HTTP&nbsp;200 and still leaves four. [Read the design walkthrough](https://github.com/ardavanshamroshan/ardavanshamroshan/blob/main/notes/checkout-retries.md).
+
+The modular Laravel store also locks stock, verifies payment webhooks and queues delivery.
 
 **More examples**
 
 - [Filament File Explorer screenshots](https://ardavanshamroshan.github.io/filament-file-explorer/#screenshots)
 - [Eloquent N+1 demo](https://github.com/ardavanshamroshan/laravel-quality/tree/main/examples/orders) — Load 20 orders and their customers in 2 queries instead of 21.
-- [Forge Kit quickstart](https://github.com/ardavanshamroshan/forge-kit#create-a-project) — Generate and run a FastAPI app.
+- [Forge Kit quickstart](https://github.com/ardavanshamroshan/forge-kit#create-a-project) — Use my Forge CLI to generate and run a FastAPI app with the shared Forge Runtime core.
 - [Larapods video tutorial](https://www.youtube.com/watch?v=ckVvxz8DCyI) — Laravel in Persian.
 
 </details>
@@ -103,10 +105,10 @@ Both drafts are mergeable and have no reviews.
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/logo-python.svg" alt="" width="22" align="absmiddle"> Python packages & tools
 
-- <a href="https://github.com/ardavanshamroshan/forge-console"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt="FastAPI "><strong>Forge Console</strong></a>&ensp;—&ensp;I built a Typer CLI to generate modules, list routes and run migrations.
-- <a href="https://github.com/ardavanshamroshan/forge-runtime"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt="FastAPI "><strong>Forge Runtime</strong></a>&ensp;—&ensp;My shared FastAPI core registers services, starts modules and checks permissions.
-- <a href="https://github.com/ardavanshamroshan/pydd"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/pypi.svg" width="27" align="absmiddle" alt="PyPI "><strong>pydd-web</strong></a>&ensp;—&ensp;Inspect Python objects in the browser with FastAPI, Flask or Django.
-- <a href="https://github.com/ardavanshamroshan/pydump"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/pypi.svg" width="27" align="absmiddle" alt="PyPI "><strong>pydump-dd</strong></a>&ensp;—&ensp;Explore nested objects and call sites in the terminal.
+- <a href="https://github.com/ardavanshamroshan/forge-console"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt="FastAPI "><strong>Forge Console</strong></a>&ensp;—&ensp;Generate modules, list routes and run migrations with Typer.
+- <a href="https://github.com/ardavanshamroshan/forge-runtime"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt="FastAPI "><strong>Forge Runtime</strong></a>&ensp;—&ensp;Register services, start modules and check permissions in FastAPI.
+- <a href="https://github.com/ardavanshamroshan/pydd"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/pypi.svg" width="27" align="absmiddle" alt="PyPI "><strong>pydd-web</strong></a>&ensp;—&ensp;Browser inspector for Python objects in FastAPI, Flask and Django.
+- <a href="https://github.com/ardavanshamroshan/pydump"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/pypi.svg" width="27" align="absmiddle" alt="PyPI "><strong>pydump-dd</strong></a>&ensp;—&ensp;Inspect nested objects and call sites in the terminal.
 
 <details>
 <summary>PyPI packages and Forge&nbsp;pull&nbsp;requests</summary>
@@ -121,16 +123,16 @@ I merged 13 pull requests across my Forge projects, including changes to [migrat
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/fast/spark.svg" alt="" width="22" align="absmiddle"> AI engineering skills
 
-- <a href="https://github.com/ardavanshamroshan/fastapi-quality"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>FastAPI Quality</strong></a>&ensp;—&ensp;Eight skills to audit async code, refactor queries and plan API migrations.
-- <a href="https://github.com/ardavanshamroshan/model-routing"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/routing.svg" width="27" align="absmiddle" alt=""><strong>Model Routing</strong></a>&ensp;—&ensp;Get a model and reasoning recommendation based on scope, uncertainty and risk.
-- <a href="https://github.com/ardavanshamroshan/persian-rtl-ui"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/persian-rtl.svg" width="27" align="absmiddle" alt=""><strong>Persian Content &amp; RTL UI</strong></a>&ensp;—&ensp;Edit Persian copy, fix RTL layouts or check both in bilingual documentation.
-- <a href="https://github.com/ardavanshamroshan/ai-skills"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/handbook.svg" width="27" align="absmiddle" alt=""><strong>AI Skills Handbook</strong></a>&ensp;—&ensp;Find the skills I build and use in Codex and Cursor, with install steps, prompts and checks.&nbsp;<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/guides.svg" alt="Documentation" title="Documentation" width="19" align="absmiddle">
+- <a href="https://github.com/ardavanshamroshan/fastapi-quality"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>FastAPI Quality</strong></a>&ensp;—&ensp;8 skills to audit async code, refactor queries and plan API migrations.
+- <a href="https://github.com/ardavanshamroshan/model-routing"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/routing.svg" width="27" align="absmiddle" alt=""><strong>Model Routing</strong></a>&ensp;—&ensp;Suggests a model and reasoning level by scope, uncertainty and risk.
+- <a href="https://github.com/ardavanshamroshan/persian-rtl-ui"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/persian-rtl.svg" width="27" align="absmiddle" alt=""><strong>Persian Content &amp; RTL UI</strong></a>&ensp;—&ensp;Edit Persian text and fix RTL layouts in bilingual docs.
+- <a href="https://github.com/ardavanshamroshan/ai-skills"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/handbook.svg" width="27" align="absmiddle" alt=""><strong>AI Skills Handbook</strong></a>&ensp;—&ensp;Setup steps, prompts and checks for my Codex and Cursor skills.&nbsp;<img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/guides.svg" alt="Documentation" title="Documentation" width="19" align="absmiddle">
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/visuals/guides.svg" alt="" width="22" align="absmiddle"> Engineering guides & labs
 
-- <a href="https://github.com/ardavanshamroshan/database-engineering-fundumentals"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/database.svg" width="27" align="absmiddle" alt=""><strong>Database Engineering</strong></a>&ensp;—&ensp;Run four SQL labs on transfers, indexing, concurrency and replica lag.
-- <a href="https://ardavanshamroshan.github.io/system-design/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/architecture.svg" width="27" align="absmiddle" alt=""><strong>System Design</strong></a>&ensp;—&ensp;Explore service boundaries and trace a duplicate reminder with nine tests.
-- <a href="https://github.com/ardavanshamroshan/designpatterns"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/layers.svg" width="27" align="absmiddle" alt=""><strong>Design Patterns</strong></a>&ensp;—&ensp;Run five Python examples to see when a design breaks a caller’s assumptions.
+- <a href="https://github.com/ardavanshamroshan/database-engineering-fundumentals"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/database.svg" width="27" align="absmiddle" alt=""><strong>Database Engineering</strong></a>&ensp;—&ensp;4 SQL labs on transfers, indexing, concurrency and replica lag.
+- <a href="https://ardavanshamroshan.github.io/system-design/"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/architecture.svg" width="27" align="absmiddle" alt=""><strong>System Design</strong></a>&ensp;—&ensp;Trace a duplicate reminder across services with 9 tests.
+- <a href="https://github.com/ardavanshamroshan/designpatterns"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/layers.svg" width="27" align="absmiddle" alt=""><strong>Design Patterns</strong></a>&ensp;—&ensp;5 Python examples of designs that break callers’ assumptions.
 
 <details>
 <summary>Exercises, Persian editions and FastAPI&nbsp;course&nbsp;projects</summary>
@@ -143,8 +145,8 @@ I merged 13 pull requests across my Forge projects, including changes to [migrat
 
 **FastAPI course projects**
 
-- <a href="https://github.com/ardavanshamroshan/fastapi-blog"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>FastAPI Blog</strong></a>&ensp;—&ensp;Build a blog API with server-rendered pages.
-- <a href="https://github.com/ardavanshamroshan/fastpanel"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>FastPanel</strong></a>&ensp;—&ensp;Build the backend for an e-commerce admin panel.
+- <a href="https://github.com/ardavanshamroshan/fastapi-blog"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>FastAPI Blog</strong></a>&ensp;—&ensp;Blog API with server-rendered pages.
+- <a href="https://github.com/ardavanshamroshan/fastpanel"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/python-tools/fastapi.svg" width="27" align="absmiddle" alt=""><strong>FastPanel</strong></a>&ensp;—&ensp;Backend for an online store’s admin panel.
 
 [Browse all packages and guides](https://ardavanshamroshan.github.io/)
 
