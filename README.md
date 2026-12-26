@@ -152,12 +152,16 @@ I merged 13 pull requests across my Forge projects, including changes to [migrat
 
 </details>
 
-## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/publications.svg" alt="" width="22" align="absmiddle"> Publications & listings
+<a name="-publications--listings"></a>
+
+## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/publications.svg" alt="" width="22" align="absmiddle"> Publications, tutorials & listings
 
 - <a href="https://laravel-news.com/community/why-one-order-can-hide-an-eloquent-n1-problem-20671"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/laravel-news.svg" width="27" align="absmiddle" alt=""><strong>Laravel News</strong></a>&ensp;—&ensp;My article on why one order can hide an Eloquent N+1&nbsp;problem
+- <a href="https://medium.com/@shamroshanardavan"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/medium.svg" width="27" align="absmiddle" alt=""><strong>Medium</strong></a>&ensp;—&ensp;<a href="https://medium.com/@shamroshanardavan/how-i-test-eloquent-query-performance-before-merging-a-pull-request-0bb1974cc423">Testing Eloquent query performance</a> · <a href="https://medium.com/@shamroshanardavan/my-cancellation-handler-returned-true-it-cancelled-zero-reminders-1aab5459716e">Designing a reminder cancellation handler</a>
+- <a href="https://dev.to/ardavan_shamroshan"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/dev.svg" width="27" align="absmiddle" alt=""><strong>DEV</strong></a>&ensp;—&ensp;<a href="https://dev.to/ardavan_shamroshan/remove-one-line-from-this-eloquent-query-which-test-fails-1a39">Catching Eloquent regressions</a> · <a href="https://dev.to/ardavan_shamroshan/why-did-my-cancellation-test-pass-only-when-the-transaction-failed-5e5g">Testing cancellation after a rollback</a>
+- <a href="https://www.youtube.com/@larapods"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/youtube.svg" width="27" align="absmiddle" alt=""><strong>YouTube</strong></a>&ensp;—&ensp;Larapods tutorials in&nbsp;Persian
 - <a href="https://filamentphp.com/plugins/ardavan-shamroshan-file-explorer"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/filament.svg" width="27" align="absmiddle" alt=""><strong>Filament</strong></a>&ensp;—&ensp;Media File Explorer for Filament&nbsp;4&nbsp;and&nbsp;5
 - <a href="https://packagist.org/packages/ardavan/filament-file-explorer"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/packagist.svg" width="27" align="absmiddle" alt=""><strong>Packagist</strong></a>&ensp;—&ensp;Filament File Explorer, 3,664 downloads
-- <a href="https://www.youtube.com/@larapods"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/youtube.svg" width="27" align="absmiddle" alt=""><strong>YouTube</strong></a>&ensp;—&ensp;Larapods tutorials in&nbsp;Persian
 - <a href="https://madewithlaravel.com/plugins"><img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/directory/made-with-laravel.svg" width="27" align="absmiddle" alt=""><strong>Made with Laravel</strong></a>&ensp;—&ensp;Filament File Explorer submitted for review
 
 ## <img src="https://raw.githubusercontent.com/ardavanshamroshan/ardavanshamroshan/main/.github/profile/clear/fast/terminal.svg" alt="" width="22" align="absmiddle"> Tech stack
